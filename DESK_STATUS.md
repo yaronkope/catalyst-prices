@@ -1,15 +1,17 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-11-29 14:53Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-11-29 15:09Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 201/201 quotes; 0 errors |
-| candidates.json | 6 | 45 | ✅ | 92 movers, market closed; 0 errors |
-| news.json | 12 | 45 | ✅ | 244 items (132 tagged = 54%), sources ok 21/21; 0 errors |
-| gnews.json | 49 | 180 | ✅ | 180 entities; 2 errors |
-| closes.json | 2499 | 1800 | ⚠️ stale | 45 sessions; 0 errors |
-| calendar.json | 650 | 1560 | ✅ | 16 earnings (12 confirmed), 3 macro; 0 errors |
+| candidates.json | 2 | 45 | ✅ | 92 movers, market closed; 0 errors |
+| news.json | 7 | 45 | ✅ | 237 items (119 tagged = 50%), sources ok 20/21; 1 errors |
+| gnews.json | 64 | 180 | ✅ | 180 entities; 2 errors |
+| closes.json | 2514 | 1800 | ⚠️ stale | 45 sessions; 0 errors |
+| calendar.json | 665 | 1560 | ✅ | 16 earnings (12 confirmed), 3 macro; 0 errors |
+
+**news.json sources down:** `bing_nvidia` no RSS entries for query 'nvidia'
 
 ## Notes from Claude Code
 
