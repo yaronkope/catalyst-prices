@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-29T04:04:12+00:00",
+"generated_at": "2026-11-30T04:04:08+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -161,6 +161,16 @@
 "confirmed": false,
 "eps_est": 0.197,
 "rev_est": 487993708820.0
+},
+{
+"t": "TSM",
+"name": "Taiwan Semiconductor Manufactur",
+"date": "2027-01-14",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 5.1641,
+"rev_est": 1707801676350.0
 }
 ],
 "macro": [
