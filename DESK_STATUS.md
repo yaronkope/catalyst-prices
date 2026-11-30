@@ -1,15 +1,15 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-11-30 07:19Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-11-30 07:34Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 201/201 quotes; 0 errors |
-| candidates.json | 12 | 45 | ✅ | 92 movers, market closed; 0 errors |
-| news.json | 16 | 45 | ✅ | 212 items (77 tagged = 36%), sources ok 21/22; 1 errors |
-| gnews.json | 73 | 180 | ✅ | 178 entities; 5 errors |
-| closes.json | 3484 | 1800 | ⚠️ stale | 45 sessions; 0 errors |
-| calendar.json | 195 | 1560 | ✅ | 17 earnings (12 confirmed), 3 macro; 0 errors |
+| candidates.json | 7 | 45 | ✅ | 92 movers, market closed; 0 errors |
+| news.json | 12 | 45 | ✅ | 215 items (79 tagged = 37%), sources ok 21/22; 1 errors |
+| gnews.json | 88 | 180 | ✅ | 178 entities; 5 errors |
+| closes.json | 3499 | 1800 | ⚠️ stale | 45 sessions; 0 errors |
+| calendar.json | 210 | 1560 | ✅ | 17 earnings (12 confirmed), 3 macro; 0 errors |
 
 **news.json sources down:** `pentagon_contracts` HTTP 403
 
