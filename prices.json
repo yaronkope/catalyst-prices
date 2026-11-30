@@ -1,18 +1,18 @@
 {
-"generated_at": "2026-11-30T12:21:24.982928+00:00",
+"generated_at": "2026-11-30T12:36:24.994327+00:00",
 "source": "yfinance",
 "count": 201,
 "ok": 201,
 "quotes": {
 "ABBN.SW": {
-"price": 67.38,
+"price": 67.46,
 "prev_close": 65.74,
-"move_pct": 2.495,
+"move_pct": 2.616,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "CHF",
-"ret_5d": -0.01376,
+"ret_5d": -0.01259,
 "mcap_usd": 141704096325
 },
 "ACN": {
@@ -49,14 +49,14 @@
 "mcap_usd": 4867606776
 },
 "AIR.PA": {
-"price": 196.26,
+"price": 196.3,
 "prev_close": 195.72,
-"move_pct": 0.276,
+"move_pct": 0.296,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "EUR",
-"ret_5d": 0.00276,
+"ret_5d": 0.00296,
 "mcap_usd": 168890885383
 },
 "AKAM": {
@@ -93,14 +93,14 @@
 "mcap_usd": 3380358134949
 },
 "AMRQ.L": {
-"price": 93.931,
+"price": 94.0,
 "prev_close": 91.4,
-"move_pct": 2.769,
+"move_pct": 2.845,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "GBp",
-"ret_5d": 0.02099,
+"ret_5d": 0.02174,
 "mcap_usd": 558158383
 },
 "AMZN": {
@@ -258,25 +258,25 @@
 "mcap_usd": 47141436326
 },
 "POLI.TA": {
-"price": 7180.0,
+"price": 7192.0,
 "prev_close": 7180.0,
-"move_pct": 0.0,
+"move_pct": 0.167,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "ILA",
-"ret_5d": 0.00279,
+"ret_5d": 0.00447,
 "mcap_usd": 28210522978
 },
 "LUMI.TA": {
-"price": 7262.0,
+"price": 7272.0,
 "prev_close": 7277.0,
-"move_pct": -0.206,
+"move_pct": -0.069,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "ILA",
-"ret_5d": 0.00721,
+"ret_5d": 0.0086,
 "mcap_usd": 32181364961
 },
 "BSY": {
@@ -401,14 +401,14 @@
 "mcap_usd": 27861045198
 },
 "CAP.PA": {
-"price": 120.2,
+"price": 120.4,
 "prev_close": 121.75,
-"move_pct": -1.273,
+"move_pct": -1.109,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "EUR",
-"ret_5d": 0.0256,
+"ret_5d": 0.0273,
 "mcap_usd": 21740888600
 },
 "CCL": {
@@ -577,25 +577,25 @@
 "mcap_usd": 59068920502
 },
 "AM.PA": {
-"price": 304.8,
+"price": 305.0,
 "prev_close": 306.4,
-"move_pct": -0.522,
+"move_pct": -0.457,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "EUR",
-"ret_5d": 0.03252,
+"ret_5d": 0.0332,
 "mcap_usd": 25550831901
 },
 "DSY.PA": {
-"price": 22.68,
+"price": 22.67,
 "prev_close": 22.65,
-"move_pct": 0.132,
+"move_pct": 0.088,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "EUR",
-"ret_5d": 0.02439,
+"ret_5d": 0.02394,
 "mcap_usd": 32550795640
 },
 "DELL": {
@@ -676,14 +676,14 @@
 "mcap_usd": 126619925217
 },
 "ELAL.TA": {
-"price": 2081.0,
+"price": 2087.0,
 "prev_close": 2062.0,
-"move_pct": 0.921,
+"move_pct": 1.212,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "ILA",
-"ret_5d": -0.06682,
+"ret_5d": -0.06413,
 "mcap_usd": 3680178881
 },
 "ESTC": {
@@ -720,14 +720,14 @@
 "mcap_usd": 2362690833
 },
 "ENOG.L": {
-"price": 655.0,
+"price": 655.5,
 "prev_close": 655.5,
-"move_pct": -0.076,
+"move_pct": 0.0,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "GBp",
-"ret_5d": 0.06331,
+"ret_5d": 0.06412,
 "mcap_usd": 1585186231
 },
 "UUUU": {
@@ -874,14 +874,14 @@
 "mcap_usd": 26790621713
 },
 "HLAG.DE": {
-"price": 124.3,
+"price": 124.1,
 "prev_close": 123.2,
-"move_pct": 0.893,
+"move_pct": 0.731,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "EUR",
-"ret_5d": 0.01552,
+"ret_5d": 0.01389,
 "mcap_usd": 23678149061
 },
 "HPE": {
@@ -940,14 +940,14 @@
 "mcap_usd": 5775503810
 },
 "ISRA.TA": {
-"price": 230.4,
+"price": 229.9,
 "prev_close": 230.0,
-"move_pct": 0.174,
+"move_pct": -0.043,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "ILA",
-"ret_5d": 0.06126,
+"ret_5d": 0.05896,
 "mcap_usd": 1803667694
 },
 "JNJ": {
@@ -1061,14 +1061,14 @@
 "mcap_usd": 9119319153
 },
 "MAERSK-B.CO": {
-"price": 19850.0,
+"price": 19855.0,
 "prev_close": 19320.0,
-"move_pct": 2.743,
+"move_pct": 2.769,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "DKK",
-"ret_5d": -0.01781,
+"ret_5d": -0.01757,
 "mcap_usd": 40581204626
 },
 "MARA": {
@@ -1204,14 +1204,14 @@
 "mcap_usd": 6383776465
 },
 "NVPT.TA": {
-"price": 11820.0,
+"price": 11670.0,
 "prev_close": 11000.0,
-"move_pct": 7.455,
+"move_pct": 6.091,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "ILA",
-"ret_5d": 0.0864,
+"ret_5d": 0.07261,
 "mcap_usd": 4093616929
 },
 "NBIS": {
@@ -1391,14 +1391,14 @@
 "mcap_usd": 94444318383
 },
 "PHOE.TA": {
-"price": 16790.0,
+"price": 16810.0,
 "prev_close": 17060.0,
-"move_pct": -1.583,
+"move_pct": -1.465,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "ILA",
-"ret_5d": 0.02943,
+"ret_5d": 0.03066,
 "mcap_usd": 12976795824
 },
 "PTC": {
@@ -1468,14 +1468,14 @@
 "mcap_usd": 17781419428
 },
 "RR.L": {
-"price": 1323.6,
+"price": 1324.4,
 "prev_close": 1310.0,
-"move_pct": 1.038,
+"move_pct": 1.099,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "GBp",
-"ret_5d": -0.00913,
+"ret_5d": -0.00853,
 "mcap_usd": 140131973488
 },
 "RCL": {
@@ -1545,14 +1545,14 @@
 "mcap_usd": 97166562266
 },
 "SU.PA": {
-"price": 224.85,
+"price": 225.3,
 "prev_close": 220.2,
-"move_pct": 2.112,
+"move_pct": 2.316,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "EUR",
-"ret_5d": -0.04664,
+"ret_5d": -0.04473,
 "mcap_usd": 141494602941
 },
 "S": {
@@ -1578,25 +1578,25 @@
 "mcap_usd": 96318700767
 },
 "SIE.DE": {
-"price": 254.6,
+"price": 254.85,
 "prev_close": 252.6,
-"move_pct": 0.792,
+"move_pct": 0.891,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "EUR",
-"ret_5d": -0.03979,
+"ret_5d": -0.03885,
 "mcap_usd": 211088751483
 },
 "ENR.DE": {
-"price": 122.06,
+"price": 122.18,
 "prev_close": 119.18,
-"move_pct": 2.417,
+"move_pct": 2.517,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "EUR",
-"ret_5d": -0.03479,
+"ret_5d": -0.03384,
 "mcap_usd": 110884780018
 },
 "000660.KS": {
@@ -2010,7 +2010,7 @@
 "price": 30.62,
 "prev_close": 30.88,
 "move_pct": -0.842,
-"asof": "2026-11-27T05:00:00+00:00",
+"asof": "2026-11-27T00:00:00+00:00",
 "session_date": "2026-11-27",
 "stale": true,
 "currency": "USD",
@@ -2062,25 +2062,25 @@
 "mcap_usd": null
 },
 "CL=F": {
-"price": 83.57,
+"price": 83.51,
 "prev_close": 83.08,
-"move_pct": 0.59,
+"move_pct": 0.518,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "USD",
-"ret_5d": -0.00488,
+"ret_5d": -0.0056,
 "mcap_usd": null
 },
 "NG=F": {
-"price": 3.439,
+"price": 3.416,
 "prev_close": 3.491,
-"move_pct": -1.49,
+"move_pct": -2.148,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "USD",
-"ret_5d": 0.00821,
+"ret_5d": 0.00147,
 "mcap_usd": null
 },
 "^TNX": {
@@ -2095,36 +2095,36 @@
 "mcap_usd": null
 },
 "BTC-USD": {
-"price": 59168.0391,
+"price": 59346.9219,
 "prev_close": 59959.4844,
-"move_pct": -1.32,
+"move_pct": -1.022,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "USD",
-"ret_5d": -0.02004,
+"ret_5d": -0.01708,
 "mcap_usd": null
 },
 "ILS=X": {
-"price": 3.3125,
+"price": 3.3105,
 "prev_close": 3.3118,
-"move_pct": 0.021,
+"move_pct": -0.04,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "ILS",
-"ret_5d": -0.00826,
+"ret_5d": -0.00886,
 "mcap_usd": null
 },
 "^TA125.TA": {
-"price": 3904.3201,
+"price": 3904.47,
 "prev_close": 3878.6899,
-"move_pct": 0.661,
+"move_pct": 0.665,
 "asof": "2026-11-30T00:00:00+00:00",
 "session_date": "2026-11-30",
 "stale": false,
 "currency": "ILS",
-"ret_5d": 0.03591,
+"ret_5d": 0.03595,
 "mcap_usd": null
 },
 "APLD": {
