@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T05:47:15.294581+00:00",
+"generated_at": "2026-12-01T06:02:15.440168+00:00",
 "source": "yfinance",
 "count": 201,
 "ok": 201,
@@ -368,14 +368,14 @@
 "mcap_usd": 92955011087
 },
 "1211.HK": {
-"price": 59.4,
+"price": 59.5,
 "prev_close": 59.6,
-"move_pct": -0.336,
+"move_pct": -0.168,
 "asof": "2026-12-01T00:00:00+00:00",
 "session_date": "2026-12-01",
 "stale": false,
 "currency": "HKD",
-"ret_5d": -0.01493,
+"ret_5d": -0.01327,
 "mcap_usd": 69379482863
 },
 "CDNS": {
@@ -1127,14 +1127,14 @@
 "mcap_usd": 6085915563
 },
 "2454.TW": {
-"price": 4140.0,
+"price": 4160.0,
 "prev_close": 3995.0,
-"move_pct": 3.63,
+"move_pct": 4.13,
 "asof": "2026-12-01T00:00:00+00:00",
 "session_date": "2026-12-01",
 "stale": false,
 "currency": "TWD",
-"ret_5d": 0.02222,
+"ret_5d": 0.02716,
 "mcap_usd": 194108298614
 },
 "META": {
@@ -1523,14 +1523,14 @@
 "mcap_usd": 159299877991
 },
 "005930.KS": {
-"price": 194000.0,
+"price": 194200.0,
 "prev_close": 191700.0,
-"move_pct": 1.2,
+"move_pct": 1.304,
 "asof": "2026-12-01T00:00:00+00:00",
 "session_date": "2026-12-01",
 "stale": false,
 "currency": "KRW",
-"ret_5d": 0.02429,
+"ret_5d": 0.02534,
 "mcap_usd": 942631578220
 },
 "SNDK": {
@@ -1600,14 +1600,14 @@
 "mcap_usd": 112427598606
 },
 "000660.KS": {
-"price": 1284000.0,
+"price": 1277000.0,
 "prev_close": 1237000.0,
-"move_pct": 3.8,
+"move_pct": 3.234,
 "asof": "2026-12-01T00:00:00+00:00",
 "session_date": "2026-12-01",
 "stale": false,
 "currency": "KRW",
-"ret_5d": 0.10881,
+"ret_5d": 0.10276,
 "mcap_usd": 658682152616
 },
 "SLB": {
@@ -1765,14 +1765,14 @@
 "mcap_usd": 46813089328
 },
 "8035.T": {
-"price": 8717.0,
+"price": 8669.0,
 "prev_close": 8723.0,
-"move_pct": -0.069,
+"move_pct": -0.619,
 "asof": "2026-12-01T00:00:00+00:00",
 "session_date": "2026-12-01",
 "stale": false,
 "currency": "JPY",
-"ret_5d": -0.0256,
+"ret_5d": -0.03096,
 "mcap_usd": 123751185650
 },
 "TSEM": {
@@ -2062,25 +2062,25 @@
 "mcap_usd": null
 },
 "CL=F": {
-"price": 83.64,
+"price": 83.59,
 "prev_close": 82.4,
-"move_pct": 1.505,
+"move_pct": 1.444,
 "asof": "2026-12-01T00:00:00+00:00",
 "session_date": "2026-12-01",
 "stale": false,
 "currency": "USD",
-"ret_5d": 0.04328,
+"ret_5d": 0.04266,
 "mcap_usd": null
 },
 "NG=F": {
-"price": 3.42,
+"price": 3.418,
 "prev_close": 3.383,
-"move_pct": 1.094,
+"move_pct": 1.035,
 "asof": "2026-12-01T00:00:00+00:00",
 "session_date": "2026-12-01",
 "stale": false,
 "currency": "USD",
-"ret_5d": 0.07412,
+"ret_5d": 0.07349,
 "mcap_usd": null
 },
 "^TNX": {
@@ -2095,25 +2095,25 @@
 "mcap_usd": null
 },
 "BTC-USD": {
-"price": 60498.4883,
+"price": 60359.7812,
 "prev_close": 59959.4844,
-"move_pct": 0.899,
+"move_pct": 0.668,
 "asof": "2026-12-01T00:00:00+00:00",
 "session_date": "2026-12-01",
 "stale": false,
 "currency": "USD",
-"ret_5d": 0.00199,
+"ret_5d": -0.00031,
 "mcap_usd": null
 },
 "ILS=X": {
-"price": 3.2742,
+"price": 3.2726,
 "prev_close": 3.3262,
-"move_pct": -1.565,
+"move_pct": -1.613,
 "asof": "2026-12-01T00:00:00+00:00",
 "session_date": "2026-12-01",
 "stale": false,
 "currency": "ILS",
-"ret_5d": -0.00759,
+"ret_5d": -0.00807,
 "mcap_usd": null
 },
 "^TA125.TA": {
