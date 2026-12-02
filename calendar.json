@@ -1,37 +1,7 @@
 {
-"generated_at": "2026-12-01T04:04:33+00:00",
+"generated_at": "2026-12-02T04:03:46+00:00",
 "horizon_days": 45,
 "earnings": [
-{
-"t": "MDB",
-"name": "MongoDB, Inc.",
-"date": "2026-12-01",
-"time": "amc",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 1.609,
-"rev_est": 761754590.0
-},
-{
-"t": "MRVL",
-"name": "Marvell Technology, Inc.",
-"date": "2026-12-01",
-"time": "amc",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 1.101,
-"rev_est": 3152214940.0
-},
-{
-"t": "OKTA",
-"name": "Okta, Inc.",
-"date": "2026-12-01",
-"time": "amc",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 0.9347,
-"rev_est": 816170660.0
-},
 {
 "t": "CRM",
 "name": "Salesforce, Inc.",
@@ -39,7 +9,7 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 3.4464,
+"eps_est": 3.4466,
 "rev_est": 11462939140.0
 },
 {
@@ -49,8 +19,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 0.5976,
-"rev_est": 1654470430.0
+"eps_est": 0.5981,
+"rev_est": 1654649920.0
 },
 {
 "t": "S",
@@ -119,8 +89,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 3.9502,
-"rev_est": 19402137910.0
+"eps_est": 3.9485,
+"rev_est": 19388712340.0
 },
 {
 "t": "MU",
@@ -207,10 +177,6 @@
 "date": "2026-12-02"
 },
 {
-"t": "BSY",
-"date": "2026-12-01"
-},
-{
 "t": "BN",
 "date": "2026-12-16"
 },
@@ -265,10 +231,6 @@
 {
 "t": "LBRT",
 "date": "2026-12-04"
-},
-{
-"t": "LMT",
-"date": "2026-12-01"
 },
 {
 "t": "2454.TW",
