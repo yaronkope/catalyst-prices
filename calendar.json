@@ -1,27 +1,7 @@
 {
-"generated_at": "2026-12-02T04:03:46+00:00",
+"generated_at": "2026-12-03T04:04:38+00:00",
 "horizon_days": 45,
 "earnings": [
-{
-"t": "CRM",
-"name": "Salesforce, Inc.",
-"date": "2026-12-02",
-"time": "amc",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 3.4466,
-"rev_est": 11462939140.0
-},
-{
-"t": "SNOW",
-"name": "Snowflake Inc.",
-"date": "2026-12-02",
-"time": "amc",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 0.5981,
-"rev_est": 1654649920.0
-},
 {
 "t": "S",
 "name": "SentinelOne, Inc.",
@@ -99,8 +79,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 38.2531,
-"rev_est": 61757870260.0
+"eps_est": 38.2464,
+"rev_est": 61756168190.0
 },
 {
 "t": "CCL",
@@ -109,8 +89,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.2238,
-"rev_est": 6471560810.0
+"eps_est": 0.2212,
+"rev_est": 6475505250.0
 },
 {
 "t": "APLD",
@@ -128,7 +108,7 @@
 "date": "2027-01-13",
 "time": "bmo",
 "source": "yfinance",
-"confirmed": false,
+"confirmed": true,
 "eps_est": 0.197,
 "rev_est": 487993708820.0
 },
@@ -173,10 +153,6 @@
 "date": "2026-12-08"
 },
 {
-"t": "LUMI.TA",
-"date": "2026-12-02"
-},
-{
 "t": "BN",
 "date": "2026-12-16"
 },
@@ -205,16 +181,8 @@
 "date": "2026-12-22"
 },
 {
-"t": "HAL",
-"date": "2026-12-02"
-},
-{
 "t": "HPE",
 "date": "2026-12-09"
-},
-{
-"t": "ICL",
-"date": "2026-12-02"
 },
 {
 "t": "ISRA.TA",
@@ -223,10 +191,6 @@
 {
 "t": "LHX",
 "date": "2026-12-04"
-},
-{
-"t": "LRCX",
-"date": "2026-12-02"
 },
 {
 "t": "LBRT",
@@ -245,10 +209,6 @@
 "date": "2026-12-31"
 },
 {
-"t": "NVDA",
-"date": "2026-12-02"
-},
-{
 "t": "OXY",
 "date": "2026-12-10"
 },
@@ -263,10 +223,6 @@
 {
 "t": "PWR",
 "date": "2027-01-04"
-},
-{
-"t": "SLB",
-"date": "2026-12-02"
 },
 {
 "t": "SEI",
