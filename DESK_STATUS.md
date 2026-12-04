@@ -1,17 +1,15 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-04 17:49Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-04 18:04Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 201/201 quotes; 0 errors |
-| candidates.json | 3 | 45 | ✅ | 93 movers, market open; 0 errors |
-| news.json | 8 | 45 | ✅ | 307 items (187 tagged = 61%), sources ok 20/21; 1 errors |
-| gnews.json | 105 | 180 | ✅ | 178 entities; 4 errors |
-| closes.json | 1234 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 825 | 1560 | ✅ | 11 earnings (8 confirmed), 3 macro; 0 errors |
-
-**news.json sources down:** `bing_israel_defense` no RSS entries for query 'Israel defense'
+| candidates.json | 18 | 45 | ✅ | 93 movers, market open; 0 errors |
+| news.json | 2 | 45 | ✅ | 319 items (191 tagged = 60%), sources ok 21/21; 0 errors |
+| gnews.json | 120 | 180 | ✅ | 178 entities; 4 errors |
+| closes.json | 1249 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 840 | 1560 | ✅ | 11 earnings (8 confirmed), 3 macro; 0 errors |
 
 ## Notes from Claude Code
 
