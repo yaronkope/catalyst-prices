@@ -1,15 +1,17 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-04 17:34Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-04 17:49Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 201/201 quotes; 0 errors |
-| candidates.json | 7 | 45 | ✅ | 96 movers, market open; 0 errors |
-| news.json | 11 | 45 | ✅ | 321 items (186 tagged = 58%), sources ok 21/21; 0 errors |
-| gnews.json | 89 | 180 | ✅ | 178 entities; 4 errors |
-| closes.json | 1219 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 810 | 1560 | ✅ | 11 earnings (8 confirmed), 3 macro; 0 errors |
+| candidates.json | 3 | 45 | ✅ | 93 movers, market open; 0 errors |
+| news.json | 8 | 45 | ✅ | 307 items (187 tagged = 61%), sources ok 20/21; 1 errors |
+| gnews.json | 105 | 180 | ✅ | 178 entities; 4 errors |
+| closes.json | 1234 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 825 | 1560 | ✅ | 11 earnings (8 confirmed), 3 macro; 0 errors |
+
+**news.json sources down:** `bing_israel_defense` no RSS entries for query 'Israel defense'
 
 ## Notes from Claude Code
 
