@@ -1,15 +1,17 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-04 16:33Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-04 16:49Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 201/201 quotes; 0 errors |
-| candidates.json | 6 | 45 | ✅ | 98 movers, market open; 0 errors |
-| news.json | 11 | 45 | ✅ | 328 items (199 tagged = 61%), sources ok 21/21; 0 errors |
-| gnews.json | 29 | 180 | ✅ | 178 entities; 4 errors |
-| closes.json | 1159 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 750 | 1560 | ✅ | 11 earnings (8 confirmed), 3 macro; 0 errors |
+| candidates.json | 1 | 45 | ✅ | 96 movers, market open; 0 errors |
+| news.json | 7 | 45 | ✅ | 307 items (187 tagged = 61%), sources ok 19/21; 2 errors |
+| gnews.json | 44 | 180 | ✅ | 178 entities; 4 errors |
+| closes.json | 1174 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 765 | 1560 | ✅ | 11 earnings (8 confirmed), 3 macro; 0 errors |
+
+**news.json sources down:** `bing_nvidia` no RSS entries for query 'nvidia'; `bing_tariffs` no RSS entries for query 'tariffs'
 
 ## Notes from Claude Code
 
