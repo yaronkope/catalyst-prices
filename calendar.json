@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T04:04:16+00:00",
+"generated_at": "2026-12-05T04:04:04+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -59,8 +59,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 3.9471,
-"rev_est": 19384045670.0
+"eps_est": 3.9462,
+"rev_est": 19379452910.0
 },
 {
 "t": "MU",
@@ -115,12 +115,6 @@
 ],
 "macro": [
 {
-"date": "2026-12-04",
-"title": "US jobs report (November 2026)",
-"time_et": "08:30",
-"source": "https://www.bls.gov/schedule/news_release/empsit.htm"
-},
-{
 "date": "2026-12-09",
 "title": "FOMC decision + SEP (Dec 8-9 meeting)",
 "time_et": "14:00",
@@ -163,10 +157,6 @@
 "date": "2027-01-15"
 },
 {
-"t": "GM",
-"date": "2026-12-04"
-},
-{
 "t": "GFS",
 "date": "2026-12-22"
 },
@@ -179,20 +169,8 @@
 "date": "2026-12-15"
 },
 {
-"t": "LHX",
-"date": "2026-12-04"
-},
-{
-"t": "LBRT",
-"date": "2026-12-04"
-},
-{
 "t": "2454.TW",
 "date": "2027-01-05"
-},
-{
-"t": "MOS",
-"date": "2026-12-04"
 },
 {
 "t": "NTR",
@@ -221,10 +199,6 @@
 {
 "t": "VST",
 "date": "2026-12-22"
-},
-{
-"t": "WDC",
-"date": "2026-12-04"
 },
 {
 "t": "WMB",
