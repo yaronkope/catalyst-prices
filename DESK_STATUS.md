@@ -1,15 +1,15 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-05 19:23Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-05 19:38Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 201/201 quotes; 0 errors |
-| candidates.json | 17 | 45 | ✅ | 114 movers, market closed; 0 errors |
-| news.json | 2 | 45 | ✅ | 306 items (182 tagged = 59%), sources ok 20/21; 1 errors |
-| gnews.json | 78 | 180 | ✅ | 181 entities; 1 errors |
-| closes.json | 1329 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 920 | 1560 | ✅ | 11 earnings (8 confirmed), 2 macro; 0 errors |
+| candidates.json | 11 | 45 | ✅ | 114 movers, market closed; 0 errors |
+| news.json | 17 | 45 | ✅ | 306 items (182 tagged = 59%), sources ok 20/21; 1 errors |
+| gnews.json | 93 | 180 | ✅ | 181 entities; 1 errors |
+| closes.json | 1344 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 935 | 1560 | ✅ | 11 earnings (8 confirmed), 2 macro; 0 errors |
 
 **news.json sources down:** `bing_hormuz_oil` no RSS entries for query 'Hormuz oil'
 
