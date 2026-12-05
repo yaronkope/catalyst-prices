@@ -1,15 +1,17 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-05 01:39Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-05 01:55Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 201/201 quotes; 0 errors |
-| candidates.json | 12 | 45 | ✅ | 106 movers, market closed; 0 errors |
-| news.json | 17 | 45 | ✅ | 315 items (185 tagged = 59%), sources ok 21/21; 0 errors |
-| gnews.json | 95 | 180 | ✅ | 181 entities; 1 errors |
-| closes.json | 265 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 1296 | 1560 | ✅ | 11 earnings (8 confirmed), 3 macro; 0 errors |
+| candidates.json | 8 | 45 | ✅ | 106 movers, market closed; 0 errors |
+| news.json | 13 | 45 | ✅ | 310 items (188 tagged = 61%), sources ok 20/21; 1 errors |
+| gnews.json | 110 | 180 | ✅ | 181 entities; 1 errors |
+| closes.json | 280 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 1311 | 1560 | ✅ | 11 earnings (8 confirmed), 3 macro; 0 errors |
+
+**news.json sources down:** `bing_tariffs` no RSS entries for query 'tariffs'
 
 ## Notes from Claude Code
 
