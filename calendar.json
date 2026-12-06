@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T04:04:04+00:00",
+"generated_at": "2026-12-06T04:03:44+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -111,6 +111,26 @@
 "confirmed": false,
 "eps_est": 5.1641,
 "rev_est": 1707801676350.0
+},
+{
+"t": "HAL",
+"name": "Halliburton Company",
+"date": "2027-01-20",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.6367,
+"rev_est": 5723423420.0
+},
+{
+"t": "TDY",
+"name": "Teledyne Technologies Incorpora",
+"date": "2027-01-20",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 6.7357,
+"rev_est": 1723910040.0
 }
 ],
 "macro": [
@@ -154,6 +174,10 @@
 },
 {
 "t": "EOG",
+"date": "2027-01-15"
+},
+{
+"t": "GD",
 "date": "2027-01-15"
 },
 {
