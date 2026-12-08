@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-07T04:03:44+00:00",
+"generated_at": "2026-12-08T04:04:33+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -19,8 +19,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 4.1293,
-"rev_est": 2561772130.0
+"eps_est": 4.1323,
+"rev_est": 2563072130.0
 },
 {
 "t": "AVGO",
@@ -29,8 +29,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 3.8279,
-"rev_est": 34892389970.0
+"eps_est": 3.8282,
+"rev_est": 34893761030.0
 },
 {
 "t": "UEC",
@@ -59,8 +59,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 3.9462,
-"rev_est": 19379452910.0
+"eps_est": 3.9458,
+"rev_est": 19371830190.0
 },
 {
 "t": "MU",
@@ -69,8 +69,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 38.1902,
-"rev_est": 61685378370.0
+"eps_est": 38.2647,
+"rev_est": 61916689830.0
 },
 {
 "t": "CCL",
@@ -138,9 +138,19 @@
 "date": "2027-01-21",
 "time": "bmo",
 "source": "yfinance",
-"confirmed": false,
+"confirmed": true,
 "eps_est": 2.0293,
 "rev_est": 13298054320.0
+},
+{
+"t": "SLB",
+"name": "SLB Limited",
+"date": "2027-01-22",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.7449,
+"rev_est": 9989481600.0
 }
 ],
 "macro": [
@@ -158,10 +168,6 @@
 }
 ],
 "ex_dividend": [
-{
-"t": "GOOGL",
-"date": "2026-12-07"
-},
 {
 "t": "AEE",
 "date": "2026-12-08"
@@ -221,10 +227,6 @@
 {
 "t": "OXY",
 "date": "2026-12-10"
-},
-{
-"t": "PHOE.TA",
-"date": "2026-12-07"
 },
 {
 "t": "PWR",
