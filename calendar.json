@@ -1,27 +1,7 @@
 {
-"generated_at": "2026-12-08T04:04:33+00:00",
+"generated_at": "2026-12-09T04:04:27+00:00",
 "horizon_days": 45,
 "earnings": [
-{
-"t": "AVAV",
-"name": "AeroVironment, Inc.",
-"date": "2026-12-08",
-"time": "amc",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 0.4211,
-"rev_est": 509570250.0
-},
-{
-"t": "SNPS",
-"name": "Synopsys, Inc.",
-"date": "2026-12-08",
-"time": "amc",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 4.1323,
-"rev_est": 2563072130.0
-},
 {
 "t": "AVGO",
 "name": "Broadcom Inc.",
@@ -49,7 +29,7 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 1.89,
+"eps_est": 1.8886,
 "rev_est": 21325430780.0
 },
 {
@@ -59,8 +39,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 3.9458,
-"rev_est": 19371830190.0
+"eps_est": 3.9443,
+"rev_est": 19372508440.0
 },
 {
 "t": "MU",
@@ -79,8 +59,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.2212,
-"rev_est": 6475505250.0
+"eps_est": 0.2225,
+"rev_est": 6477056310.0
 },
 {
 "t": "APLD",
@@ -169,10 +149,6 @@
 ],
 "ex_dividend": [
 {
-"t": "AEE",
-"date": "2026-12-08"
-},
-{
 "t": "APO",
 "date": "2026-12-31"
 },
@@ -235,10 +211,6 @@
 {
 "t": "CRM",
 "date": "2026-12-17"
-},
-{
-"t": "SEI",
-"date": "2026-12-08"
 },
 {
 "t": "TSM",
