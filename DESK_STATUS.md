@@ -1,15 +1,17 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-09 12:05Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-09 12:17Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
-| prices.json | 4 | 30 | ✅ | 201/201 quotes; 0 errors |
-| candidates.json | 18 | 45 | ✅ | 58 movers, market pre; 0 errors |
-| news.json | 3 | 45 | ✅ | 330 items (197 tagged = 60%), sources ok 21/21; 0 errors |
-| gnews.json | 120 | 180 | ✅ | 178 entities; 4 errors |
-| closes.json | 890 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 481 | 1560 | ✅ | 13 earnings (7 confirmed), 2 macro; 0 errors |
+| prices.json | 1 | 30 | ✅ | 201/201 quotes; 0 errors |
+| candidates.json | 10 | 45 | ✅ | 58 movers, market pre; 0 errors |
+| news.json | 10 | 45 | ✅ | 390 items (219 tagged = 56%), sources ok 31/36; 5 errors |
+| gnews.json | 12 | 180 | ✅ | 177 entities; 7 errors |
+| closes.json | 902 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 493 | 1560 | ✅ | 13 earnings (7 confirmed), 2 macro; 0 errors |
+
+**news.json sources down:** `capitoltrades` HTTP 429; `coreweave` no headline links matched on https://www.coreweave.com/newsroom (layout changed?); `ferc` HTTP 403; `iren` HTTP 403; `pentagon_contracts` HTTP 403
 
 ## Notes from Claude Code
 
