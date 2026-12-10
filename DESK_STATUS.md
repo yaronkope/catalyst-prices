@@ -1,15 +1,17 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-10 20:21Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-10 20:37Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 201/201 quotes; 0 errors |
-| candidates.json | 15 | 45 | ✅ | 116 movers, market open; 0 errors |
-| news.json | 20 | 45 | ✅ | 327 items (182 tagged = 56%), sources ok 21/21; 0 errors |
-| gnews.json | 17 | 180 | ✅ | 181 entities; 1 errors |
-| closes.json | 1386 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 977 | 1560 | ✅ | 12 earnings (7 confirmed), 1 macro; 0 errors |
+| candidates.json | 10 | 45 | ✅ | 116 movers, market open; 0 errors |
+| news.json | 15 | 45 | ✅ | 316 items (182 tagged = 58%), sources ok 20/21; 1 errors |
+| gnews.json | 32 | 180 | ✅ | 181 entities; 1 errors |
+| closes.json | 1401 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 993 | 1560 | ✅ | 12 earnings (7 confirmed), 1 macro; 0 errors |
+
+**news.json sources down:** `bing_data_center` no RSS entries for query 'data center'
 
 ## Notes from Claude Code
 
