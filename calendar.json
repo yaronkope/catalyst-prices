@@ -1,17 +1,7 @@
 {
-"generated_at": "2026-12-09T04:04:27+00:00",
+"generated_at": "2026-12-10T04:04:25+00:00",
 "horizon_days": 45,
 "earnings": [
-{
-"t": "AVGO",
-"name": "Broadcom Inc.",
-"date": "2026-12-09",
-"time": "amc",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 3.8282,
-"rev_est": 34893761030.0
-},
 {
 "t": "UEC",
 "name": "Uranium Energy Corp.",
@@ -29,7 +19,7 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 1.8886,
+"eps_est": 1.8884,
 "rev_est": 21325430780.0
 },
 {
@@ -39,8 +29,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 3.9443,
-"rev_est": 19372508440.0
+"eps_est": 3.9439,
+"rev_est": 19370473660.0
 },
 {
 "t": "MU",
@@ -58,9 +48,9 @@
 "date": "2026-12-18",
 "time": "bmo",
 "source": "yfinance",
-"confirmed": false,
-"eps_est": 0.2225,
-"rev_est": 6477056310.0
+"confirmed": true,
+"eps_est": 0.2212,
+"rev_est": 6473167420.0
 },
 {
 "t": "APLD",
@@ -119,8 +109,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 2.0293,
-"rev_est": 13298054320.0
+"eps_est": 2.0294,
+"rev_est": 13297050440.0
 },
 {
 "t": "SLB",
@@ -134,12 +124,6 @@
 }
 ],
 "macro": [
-{
-"date": "2026-12-09",
-"title": "FOMC decision + SEP (Dec 8-9 meeting)",
-"time_et": "14:00",
-"source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm (time = usual statement time, not stated on the page)"
-},
 {
 "date": "2026-12-10",
 "title": "US CPI (November 2026)",
@@ -155,6 +139,10 @@
 {
 "t": "BN",
 "date": "2026-12-16"
+},
+{
+"t": "DELL",
+"date": "2027-01-19"
 },
 {
 "t": "DVN",
@@ -179,10 +167,6 @@
 {
 "t": "GFS",
 "date": "2026-12-22"
-},
-{
-"t": "HPE",
-"date": "2026-12-09"
 },
 {
 "t": "ISRA.TA",
