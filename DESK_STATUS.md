@@ -1,17 +1,17 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-11 06:27Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-11 06:42Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 201/201 quotes; 0 errors |
-| candidates.json | 1 | 45 | ✅ | 128 movers, market closed; 0 errors |
-| news.json | 6 | 45 | ✅ | 296 items (167 tagged = 56%), sources ok 20/22; 2 errors |
-| gnews.json | 23 | 180 | ✅ | 180 entities; 2 errors |
-| closes.json | 553 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 144 | 1560 | ✅ | 12 earnings (6 confirmed), 0 macro; 1 errors |
+| candidates.json | 16 | 45 | ✅ | 128 movers, market closed; 0 errors |
+| news.json | 1 | 45 | ✅ | 316 items (186 tagged = 59%), sources ok 21/22; 1 errors |
+| gnews.json | 38 | 180 | ✅ | 180 entities; 2 errors |
+| closes.json | 568 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 159 | 1560 | ✅ | 12 earnings (6 confirmed), 0 macro; 1 errors |
 
-**news.json sources down:** `edgar_fts` timeout after 15s; `pentagon_contracts` HTTP 403
+**news.json sources down:** `pentagon_contracts` HTTP 403
 
 ## Notes from Claude Code
 
