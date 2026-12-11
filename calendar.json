@@ -1,17 +1,7 @@
 {
-"generated_at": "2026-12-10T04:04:25+00:00",
+"generated_at": "2026-12-11T04:03:47+00:00",
 "horizon_days": 45,
 "earnings": [
-{
-"t": "UEC",
-"name": "Uranium Energy Corp.",
-"date": "2026-12-10",
-"time": "bmo",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 0.0,
-"rev_est": 9501500.0
-},
 {
 "t": "ORCL",
 "name": "Oracle Corporation",
@@ -19,8 +9,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 1.8884,
-"rev_est": 21325430780.0
+"eps_est": 1.8889,
+"rev_est": 21320372610.0
 },
 {
 "t": "ACN",
@@ -30,7 +20,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 3.9439,
-"rev_est": 19370473660.0
+"rev_est": 19370282360.0
 },
 {
 "t": "MU",
@@ -39,8 +29,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 38.2647,
-"rev_est": 61916689830.0
+"eps_est": 38.2826,
+"rev_est": 61941998650.0
 },
 {
 "t": "CCL",
@@ -50,7 +40,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.2212,
-"rev_est": 6473167420.0
+"rev_est": 6471316500.0
 },
 {
 "t": "APLD",
@@ -80,7 +70,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 5.1641,
-"rev_est": 1707801676350.0
+"rev_est": 1710372945580.0
 },
 {
 "t": "HAL",
@@ -121,21 +111,20 @@
 "confirmed": false,
 "eps_est": 0.7449,
 "rev_est": 9989481600.0
-}
-],
-"macro": [
-{
-"date": "2026-12-10",
-"title": "US CPI (November 2026)",
-"time_et": "08:30",
-"source": "https://www.bls.gov/schedule/news_release/cpi.htm"
-}
-],
-"ex_dividend": [
-{
-"t": "APO",
-"date": "2026-12-31"
 },
+{
+"t": "BKR",
+"name": "Baker Hughes Company",
+"date": "2027-01-25",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.6795,
+"rev_est": 8265881659.0
+}
+],
+"macro": [],
+"ex_dividend": [
 {
 "t": "BN",
 "date": "2026-12-16"
@@ -185,20 +174,12 @@
 "date": "2026-12-31"
 },
 {
-"t": "OXY",
-"date": "2026-12-10"
-},
-{
 "t": "PWR",
 "date": "2027-01-04"
 },
 {
 "t": "CRM",
 "date": "2026-12-17"
-},
-{
-"t": "TSM",
-"date": "2026-12-10"
 },
 {
 "t": "VZ",
@@ -213,5 +194,7 @@
 "date": "2026-12-11"
 }
 ],
-"errors": []
+"errors": [
+"NVPT.TA: earnings_dates KeyError: ['Earnings Date']"
+]
 }
