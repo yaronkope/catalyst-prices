@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T04:03:47+00:00",
+"generated_at": "2026-12-12T04:03:46+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -9,8 +9,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 1.8889,
-"rev_est": 21320372610.0
+"eps_est": 1.8896,
+"rev_est": 21315473520.0
 },
 {
 "t": "ACN",
@@ -29,7 +29,7 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 38.2826,
+"eps_est": 38.2881,
 "rev_est": 61941998650.0
 },
 {
@@ -80,7 +80,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 0.6367,
-"rev_est": 5723423420.0
+"rev_est": 5723906530.0
 },
 {
 "t": "TDY",
@@ -110,7 +110,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 0.7449,
-"rev_est": 9989481600.0
+"rev_est": 9989198660.0
 },
 {
 "t": "BKR",
@@ -119,12 +119,76 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.6795,
-"rev_est": 8265881659.0
+"eps_est": 0.6807,
+"rev_est": 8279471410.0
+},
+{
+"t": "BA",
+"name": "Boeing Company (The)",
+"date": "2027-01-26",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": -0.7651,
+"rev_est": 25557268300.0
+},
+{
+"t": "JNJ",
+"name": "Johnson & Johnson",
+"date": "2027-01-26",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 2.5243,
+"rev_est": 26382040690.0
+},
+{
+"t": "LMT",
+"name": "Lockheed Martin Corporation",
+"date": "2027-01-26",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 8.3384,
+"rev_est": 22654193310.0
+},
+{
+"t": "NOC",
+"name": "Northrop Grumman Corporation",
+"date": "2027-01-26",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 7.945,
+"rev_est": 12202146980.0
+},
+{
+"t": "RCL",
+"name": "Royal Caribbean Cruises Ltd.",
+"date": "2027-01-26",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 3.5606,
+"rev_est": 4663549110.0
+},
+{
+"t": "RTX",
+"name": "RTX Corporation",
+"date": "2027-01-26",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1.8317,
+"rev_est": 25885408440.0
 }
 ],
 "macro": [],
 "ex_dividend": [
+{
+"t": "APA",
+"date": "2027-01-22"
+},
 {
 "t": "BN",
 "date": "2026-12-16"
@@ -188,13 +252,7 @@
 {
 "t": "VST",
 "date": "2026-12-22"
-},
-{
-"t": "WMB",
-"date": "2026-12-11"
 }
 ],
-"errors": [
-"NVPT.TA: earnings_dates KeyError: ['Earnings Date']"
-]
+"errors": []
 }
