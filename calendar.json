@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T04:03:59+00:00",
+"generated_at": "2026-12-14T04:03:58+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -331,6 +331,106 @@
 "confirmed": false,
 "eps_est": 0.2213,
 "rev_est": 77054073570.0
+},
+{
+"t": "373220.KS",
+"name": "LG Energy Solution",
+"date": "2027-01-28",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1310.12,
+"rev_est": 10024792730000.0
+},
+{
+"t": "AAPL",
+"name": "Apple Inc.",
+"date": "2027-01-28",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 2.9164,
+"rev_est": 156576228620.0
+},
+{
+"t": "ABBN.SW",
+"name": "ABB LTD N",
+"date": "2027-01-28",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 0.998,
+"rev_est": 10391340880.0
+},
+{
+"t": "BX",
+"name": "Blackstone Inc.",
+"date": "2027-01-28",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1.7227,
+"rev_est": 4269425000.0
+},
+{
+"t": "INTC",
+"name": "Intel Corporation",
+"date": "2027-01-28",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.2489,
+"rev_est": 15617554360.0
+},
+{
+"t": "LHX",
+"name": "L3Harris Technologies, Inc.",
+"date": "2027-01-28",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 3.1797,
+"rev_est": 5966943350.0
+},
+{
+"t": "TMUS",
+"name": "T-Mobile US, Inc.",
+"date": "2027-01-28",
+"time": "amc",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 2.585,
+"rev_est": 25489453890.0
+},
+{
+"t": "VLO",
+"name": "Valero Energy Corporation",
+"date": "2027-01-28",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 18.6003,
+"rev_est": 40508524680.0
+},
+{
+"t": "VZ",
+"name": "Verizon Communications Inc.",
+"date": "2027-01-28",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1.1526,
+"rev_est": 37066375980.0
+},
+{
+"t": "WDC",
+"name": "Western Digital Corporation",
+"date": "2027-01-28",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 5.8734,
+"rev_est": 5126915500.0
 }
 ],
 "macro": [],
@@ -368,6 +468,10 @@
 "date": "2027-01-15"
 },
 {
+"t": "GE",
+"date": "2026-12-28"
+},
+{
 "t": "GD",
 "date": "2027-01-15"
 },
@@ -378,6 +482,10 @@
 {
 "t": "ISRA.TA",
 "date": "2026-12-15"
+},
+{
+"t": "MRVL",
+"date": "2027-01-08"
 },
 {
 "t": "2454.TW",
