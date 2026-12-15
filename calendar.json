@@ -1,17 +1,7 @@
 {
-"generated_at": "2026-12-14T04:03:58+00:00",
+"generated_at": "2026-12-15T04:03:42+00:00",
 "horizon_days": 45,
 "earnings": [
-{
-"t": "ORCL",
-"name": "Oracle Corporation",
-"date": "2026-12-14",
-"time": "amc",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 1.8896,
-"rev_est": 21315473520.0
-},
 {
 "t": "ACN",
 "name": "Accenture plc",
@@ -19,8 +9,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 3.9439,
-"rev_est": 19370282360.0
+"eps_est": 3.9422,
+"rev_est": 19362517140.0
 },
 {
 "t": "MU",
@@ -29,8 +19,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 38.3243,
-"rev_est": 61987453200.0
+"eps_est": 38.444,
+"rev_est": 62160857510.0
 },
 {
 "t": "CCL",
@@ -39,8 +29,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 0.2217,
-"rev_est": 6471316500.0
+"eps_est": 0.2221,
+"rev_est": 6470053350.0
 },
 {
 "t": "APLD",
@@ -60,7 +50,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.197,
-"rev_est": 487993708820.0
+"rev_est": 487055538890.0
 },
 {
 "t": "TSM",
@@ -71,16 +61,6 @@
 "confirmed": false,
 "eps_est": 5.1641,
 "rev_est": 1710372945580.0
-},
-{
-"t": "HAL",
-"name": "Halliburton Company",
-"date": "2027-01-20",
-"time": "bmo",
-"source": "yfinance",
-"confirmed": false,
-"eps_est": 0.6367,
-"rev_est": 5723906530.0
 },
 {
 "t": "TDY",
@@ -119,8 +99,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.6807,
-"rev_est": 8279471410.0
+"eps_est": 0.6794,
+"rev_est": 8283681610.0
 },
 {
 "t": "BA",
@@ -133,14 +113,24 @@
 "rev_est": 25557268300.0
 },
 {
+"t": "HAL",
+"name": "Halliburton Company",
+"date": "2027-01-26",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 0.6367,
+"rev_est": 5723906530.0
+},
+{
 "t": "JNJ",
 "name": "Johnson & Johnson",
 "date": "2027-01-26",
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 2.5243,
-"rev_est": 26382040690.0
+"eps_est": 2.468,
+"rev_est": 26376314030.0
 },
 {
 "t": "LMT",
@@ -189,8 +179,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 119034.58,
-"rev_est": 130197848810000.0
+"eps_est": 118053.94,
+"rev_est": 129876641910000.0
 },
 {
 "t": "005930.KS",
@@ -199,7 +189,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 16447.191,
+"eps_est": 16447.146,
 "rev_est": 222687397110000.0
 },
 {
@@ -210,7 +200,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 15.3884,
-"rev_est": 14815250410.0
+"rev_est": 14815131580.0
 },
 {
 "t": "GD",
@@ -309,8 +299,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 0.6605,
-"rev_est": 4266165300.0
+"eps_est": 0.6614,
+"rev_est": 4268165300.0
 },
 {
 "t": "TSLA",
@@ -320,7 +310,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 0.5033,
-"rev_est": 29080147860.0
+"rev_est": 29074325370.0
 },
 {
 "t": "UMC",
@@ -380,7 +370,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 0.2489,
-"rev_est": 15617554360.0
+"rev_est": 15617278600.0
 },
 {
 "t": "LHX",
@@ -419,8 +409,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 1.1526,
-"rev_est": 37066375980.0
+"eps_est": 1.1528,
+"rev_est": 37071198180.0
 },
 {
 "t": "WDC",
@@ -431,6 +421,26 @@
 "confirmed": false,
 "eps_est": 5.8734,
 "rev_est": 5126915500.0
+},
+{
+"t": "CVX",
+"name": "Chevron Corporation",
+"date": "2027-01-29",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 5.6,
+"rev_est": 66562815409.0
+},
+{
+"t": "XOM",
+"name": "ExxonMobil Holdings Corporation",
+"date": "2027-01-29",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 4.0509,
+"rev_est": 123400686720.0
 }
 ],
 "macro": [],
@@ -490,10 +500,6 @@
 {
 "t": "2454.TW",
 "date": "2027-01-05"
-},
-{
-"t": "META",
-"date": "2026-12-14"
 },
 {
 "t": "NTR",
