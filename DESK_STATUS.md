@@ -1,15 +1,15 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-16 09:36Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-16 09:51Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 201/201 quotes; 0 errors |
-| candidates.json | 9 | 45 | ✅ | 69 movers, market pre; 0 errors |
-| news.json | 14 | 45 | ✅ | 308 items (180 tagged = 58%), sources ok 21/21; 0 errors |
-| gnews.json | 91 | 180 | ✅ | 177 entities; 5 errors |
-| closes.json | 741 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 332 | 1560 | ✅ | 44 earnings (15 confirmed), 0 macro; 0 errors |
+| candidates.json | 4 | 45 | ✅ | 69 movers, market pre; 0 errors |
+| news.json | 8 | 45 | ✅ | 307 items (180 tagged = 59%), sources ok 21/21; 0 errors |
+| gnews.json | 106 | 180 | ✅ | 177 entities; 5 errors |
+| closes.json | 756 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 347 | 1560 | ✅ | 44 earnings (15 confirmed), 0 macro; 0 errors |
 
 ## Notes from Claude Code
 
