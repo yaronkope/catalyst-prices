@@ -1,15 +1,17 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-16 02:16Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-16 02:31Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
-| prices.json | 0 | 30 | ✅ | 201/201 quotes; 0 errors |
-| candidates.json | 10 | 45 | ✅ | 68 movers, market closed; 0 errors |
-| news.json | 14 | 45 | ✅ | 315 items (190 tagged = 60%), sources ok 21/21; 0 errors |
-| gnews.json | 12 | 180 | ✅ | 179 entities; 3 errors |
-| closes.json | 302 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 1333 | 1560 | ✅ | 44 earnings (15 confirmed), 0 macro; 0 errors |
+| prices.json | 1 | 30 | ✅ | 201/201 quotes; 0 errors |
+| candidates.json | 5 | 45 | ✅ | 68 movers, market closed; 0 errors |
+| news.json | 10 | 45 | ✅ | 304 items (189 tagged = 62%), sources ok 20/21; 1 errors |
+| gnews.json | 27 | 180 | ✅ | 179 entities; 3 errors |
+| closes.json | 317 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 1348 | 1560 | ✅ | 44 earnings (15 confirmed), 0 macro; 0 errors |
+
+**news.json sources down:** `bing_fda_approval` no RSS entries for query 'FDA approval'
 
 ## Notes from Claude Code
 
