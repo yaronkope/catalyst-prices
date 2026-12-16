@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-15T04:03:42+00:00",
+"generated_at": "2026-12-16T04:03:53+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -10,7 +10,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 3.9422,
-"rev_est": 19362517140.0
+"rev_est": 19362704100.0
 },
 {
 "t": "MU",
@@ -60,7 +60,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 5.1641,
-"rev_est": 1710372945580.0
+"rev_est": 1711755995810.0
 },
 {
 "t": "TDY",
@@ -89,8 +89,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.7449,
-"rev_est": 9989198660.0
+"eps_est": 0.7437,
+"rev_est": 9985549180.0
 },
 {
 "t": "BKR",
@@ -109,8 +109,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": -0.7651,
-"rev_est": 25557268300.0
+"eps_est": -0.7723,
+"rev_est": 25518220680.0
 },
 {
 "t": "HAL",
@@ -129,7 +129,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 2.468,
+"eps_est": 2.4155,
 "rev_est": 26376314030.0
 },
 {
@@ -269,7 +269,7 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 4.8528,
+"eps_est": 4.853,
 "rev_est": 96690198770.0
 },
 {
@@ -289,8 +289,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 0.541,
-"rev_est": 34649948300.0
+"eps_est": 0.5405,
+"rev_est": 34683507570.0
 },
 {
 "t": "TEVA",
@@ -310,7 +310,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 0.5033,
-"rev_est": 29074325370.0
+"rev_est": 29050181190.0
 },
 {
 "t": "UMC",
@@ -390,7 +390,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 2.585,
-"rev_est": 25489453890.0
+"rev_est": 25468421760.0
 },
 {
 "t": "VLO",
@@ -399,7 +399,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 18.6003,
+"eps_est": 18.1728,
 "rev_est": 40508524680.0
 },
 {
@@ -429,7 +429,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 5.6,
+"eps_est": 5.5995,
 "rev_est": 66562815409.0
 },
 {
@@ -462,14 +462,6 @@
 "date": "2027-01-19"
 },
 {
-"t": "DVN",
-"date": "2026-12-15"
-},
-{
-"t": "DLR",
-"date": "2026-12-15"
-},
-{
 "t": "ESLT",
 "date": "2026-12-21"
 },
@@ -488,10 +480,6 @@
 {
 "t": "GFS",
 "date": "2026-12-22"
-},
-{
-"t": "ISRA.TA",
-"date": "2026-12-15"
 },
 {
 "t": "MRVL",
