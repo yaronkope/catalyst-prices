@@ -1,18 +1,18 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-17 08:16Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-17 08:31Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 202/202 quotes; 0 errors |
-| candidates.json | 10 | 45 | ✅ | 81 movers, market closed; 0 errors |
-| news.json | 10 | 45 | ✅ | 403 items (225 tagged = 56%), sources ok 36/41; 5 errors |
-| gnews.json | 12 | 180 | ✅ | 176 entities; 6 errors |
-| closes.json | 661 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 252 | 1560 | ✅ | 44 earnings (15 confirmed), 0 macro; 0 errors |
-| movers.json | 62 | 1200 | ✅ | session 2026-12-16 (final), 44 movers >=10%, 38 outside tickers.txt; 0 errors |
+| candidates.json | 4 | 45 | ✅ | 82 movers, market closed; 0 errors |
+| news.json | 10 | 45 | ✅ | 337 items (202 tagged = 60%), sources ok 26/27; 1 errors |
+| gnews.json | 27 | 180 | ✅ | 176 entities; 6 errors |
+| closes.json | 676 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 267 | 1560 | ✅ | 44 earnings (15 confirmed), 0 macro; 0 errors |
+| movers.json | 77 | 1200 | ✅ | session 2026-12-16 (final), 44 movers >=10%, 38 outside tickers.txt; 0 errors |
 
-**news.json sources down:** `capitoltrades` HTTP 429; `coreweave` no headline links matched on https://www.coreweave.com/newsroom (layout changed?); `ferc` HTTP 403; `iren` HTTP 403; `pentagon_contracts` HTTP 403
+**news.json sources down:** `pentagon_contracts` HTTP 403
 
 ## Notes from Claude Code
 
