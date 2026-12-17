@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T04:03:53+00:00",
+"generated_at": "2026-12-17T04:04:26+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -9,8 +9,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 3.9422,
-"rev_est": 19362704100.0
+"eps_est": 3.9376,
+"rev_est": 19339269310.0
 },
 {
 "t": "MU",
@@ -29,7 +29,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 0.2221,
+"eps_est": 0.2222,
 "rev_est": 6470053350.0
 },
 {
@@ -60,7 +60,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 5.1641,
-"rev_est": 1711755995810.0
+"rev_est": 1711756495810.0
 },
 {
 "t": "TDY",
@@ -69,7 +69,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 6.7357,
+"eps_est": 6.7371,
 "rev_est": 1723910040.0
 },
 {
@@ -89,8 +89,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.7437,
-"rev_est": 9985549180.0
+"eps_est": 0.7418,
+"rev_est": 9982030200.0
 },
 {
 "t": "BKR",
@@ -159,8 +159,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 3.5606,
-"rev_est": 4663549110.0
+"eps_est": 3.5608,
+"rev_est": 4664946430.0
 },
 {
 "t": "RTX",
@@ -260,7 +260,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 8.7188,
-"rev_est": 75177889320.0
+"rev_est": 75172740390.0
 },
 {
 "t": "MSFT",
@@ -270,7 +270,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 4.853,
-"rev_est": 96690198770.0
+"rev_est": 96690191080.0
 },
 {
 "t": "NOW",
@@ -279,7 +279,7 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 1.0663,
+"eps_est": 1.0653,
 "rev_est": 4370528970.0
 },
 {
@@ -289,8 +289,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 0.5405,
-"rev_est": 34683507570.0
+"eps_est": 0.541,
+"rev_est": 34674689750.0
 },
 {
 "t": "TEVA",
@@ -309,7 +309,7 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.5033,
+"eps_est": 0.5069,
 "rev_est": 29050181190.0
 },
 {
@@ -350,7 +350,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.998,
-"rev_est": 10391340880.0
+"rev_est": 10377633480.0
 },
 {
 "t": "BX",
@@ -359,7 +359,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 1.7227,
+"eps_est": 1.7226,
 "rev_est": 4269425000.0
 },
 {
@@ -390,7 +390,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 2.585,
-"rev_est": 25468421760.0
+"rev_est": 25480198120.0
 },
 {
 "t": "VLO",
@@ -399,8 +399,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 18.1728,
-"rev_est": 40508524680.0
+"eps_est": 17.6926,
+"rev_est": 42163635790.0
 },
 {
 "t": "VZ",
@@ -409,8 +409,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 1.1528,
-"rev_est": 37071198180.0
+"eps_est": 1.1524,
+"rev_est": 37113974550.0
 },
 {
 "t": "WDC",
@@ -429,8 +429,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 5.5995,
-"rev_est": 66562815409.0
+"eps_est": 5.5015,
+"rev_est": 65510724500.0
 },
 {
 "t": "XOM",
@@ -439,8 +439,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 4.0509,
-"rev_est": 123400686720.0
+"eps_est": 3.9635,
+"rev_est": 121566286720.0
 }
 ],
 "macro": [],
@@ -452,10 +452,6 @@
 {
 "t": "AVGO",
 "date": "2026-12-21"
-},
-{
-"t": "BN",
-"date": "2026-12-16"
 },
 {
 "t": "DELL",
@@ -492,6 +488,10 @@
 {
 "t": "NTR",
 "date": "2026-12-31"
+},
+{
+"t": "ORCL",
+"date": "2027-01-08"
 },
 {
 "t": "PWR",
