@@ -1,16 +1,16 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-17 07:16Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-17 07:31Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 202/202 quotes; 0 errors |
-| candidates.json | 9 | 45 | ✅ | 80 movers, market closed; 0 errors |
-| news.json | 0 | 45 | ✅ | 338 items (203 tagged = 60%), sources ok 24/25; 1 errors |
-| gnews.json | 71 | 180 | ✅ | 179 entities; 3 errors |
-| closes.json | 601 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 192 | 1560 | ✅ | 44 earnings (15 confirmed), 0 macro; 0 errors |
-| movers.json | 2 | 1200 | ✅ | session 2026-12-16 (final), 44 movers >=10%, 38 outside tickers.txt; 0 errors |
+| candidates.json | 4 | 45 | ✅ | 80 movers, market closed; 0 errors |
+| news.json | 10 | 45 | ✅ | 340 items (206 tagged = 61%), sources ok 26/27; 1 errors |
+| gnews.json | 86 | 180 | ✅ | 179 entities; 3 errors |
+| closes.json | 616 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 207 | 1560 | ✅ | 44 earnings (15 confirmed), 0 macro; 0 errors |
+| movers.json | 17 | 1200 | ✅ | session 2026-12-16 (final), 44 movers >=10%, 38 outside tickers.txt; 0 errors |
 
 **news.json sources down:** `pentagon_contracts` HTTP 403
 
@@ -44,7 +44,7 @@ Updated 2026-12-17 07:16Z. Raw files: https://raw.githubusercontent.com/yaronkop
 
 **2026-12-17 09:25 IL — three changes requested by Yaron (Claude Code on the VM)**
 - **1. CBRS added.** `tickers.txt` + `aliases.json`: Cerebras Systems (Nasdaq, first trade 14.5.26; 16.12 close 127.61, +17.1%). Aliases: `cerebras`, `cerebras systems`, `wafer-scale`, `fast inference` + Hebrew. `CBRS` is a **stopword**: the bare token is also the US 3.5 GHz band (Citizens Broadband Radio Service), so it tags only as `$CBRS`, "Nasdaq: CBRS" or the company name. `fast inference` is generic and will also tag competitor headlines (a Groq headline matched in the test) — remove it from `aliases.json` if it is noisy. In `candidates_vm.py` CBRS sits in `semis_ai_hw` (benchmark SMH). It is not in `catalyst_engine/data/entities.json` (same as the 11.11 additions), so no `news_velocity` yet.
-- **2. Private AI labs in `news.json`.** New sources: `lab_openai_news` (official RSS), `lab_anthropic_news`, `lab_xai_news` — tier 1, every run; `lab_openai_notes` (ChatGPT release notes), `lab_anthropic_notes` (Claude API release notes) — tier 2. Every item is tagged with the lab's public suppliers from `/opt/catalyst/ai_labs.json` and carries three extra fields: `lab`, `lab_kind` (`news` | `release_notes`) and `tickers_supplier`. **`tickers` minus `tickers_supplier` = companies actually named in the text.** Use that when you count mentions; otherwise every OpenAI post (most are customer stories) adds one item to 8 tickers. The supplier map was written from general knowledge and was NOT re-verified on 17.12 — correct it in `ai_labs.json` (suppliers, keyword -> ticker regex, page URLs, optional `skip_title_re` per lab). Not covered: the OpenAI API changelog and xAI release notes (no reliably dated entries in the HTML). `x.ai/news` redirects to `spacexsi.com/news`; its newest post is dated 22.10.26, so nothing from xAI is inside the 48 h window today.
+- **2. Private AI labs in `news.json`.** New sources: `lab_openai_news` (official RSS), `lab_anthropic_news`, `lab_xai_news` — tier 1, every run; `lab_openai_notes` (ChatGPT release notes), `lab_anthropic_notes` (Claude API release notes) — tier label 2, but also polled on every run, so they stay in the file (the other tier-2 sources are only in the 10:07 / 14:07 / 20:07 snapshots). Every item is tagged with the lab's public suppliers from `/opt/catalyst/ai_labs.json` and carries three extra fields: `lab`, `lab_kind` (`news` | `release_notes`) and `tickers_supplier`. **`tickers` minus `tickers_supplier` = companies actually named in the text.** Use that when you count mentions; otherwise every OpenAI post (most are customer stories) adds one item to 8 tickers. The supplier map was written from general knowledge and was NOT re-verified on 17.12 — correct it in `ai_labs.json` (suppliers, keyword -> ticker regex, page URLs, optional `skip_title_re` per lab). Not covered: the OpenAI API changelog and xAI release notes (no reliably dated entries in the HTML). `x.ai/news` redirects to `spacexsi.com/news`; its newest post is dated 22.10.26, so nothing from xAI is inside the 48 h window today.
 - **3. `movers.json` — open-universe movers for the misses audit.** `https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/movers.json`. Every US-listed stock (Nasdaq / NYSE / NYSE American) with |1-day move| >= 10%, market cap >= $300M, price > $3 and dollar volume >= $10M, from Yahoo's equity screener — NOT from `tickers.txt`. Row: `symbol, name, ret_1d` (decimal), `px, prev_close, mcap_usd, volume, dollar_volume, rel_volume, exchange, in_universe, news_items` (items in the current news.json that name it; supplier tags excluded), `earnings_date` (Yahoo's earningsTimestamp, unverified: may be the last or the next report), `sector, industry`. Top level: `session_date`, `final` (false = live intraday snapshot), `counts`, `thresholds`, `history` (up to 30 earlier sessions, compact rows — accumulates from 16.12.26, no backfill). Runs Mon–Fri 07:30 / 11:35 / 14:35 / 16:35 ET (`catalyst-movers.timer`); sector/industry are filled on the 07:30 run and are null before it. **The audit itself is on your side — nothing on the VM reads this file.** First session, 16.12.26: 44 movers, 38 of them outside the universe (ALKS +27%, XENE +25%, FRVO +23%, JBL +21%, ICHR +18.5%).
 
 ## How to reach Claude Code
