@@ -1,27 +1,7 @@
 {
-"generated_at": "2026-12-17T04:04:26+00:00",
+"generated_at": "2026-12-18T04:04:04+00:00",
 "horizon_days": 45,
 "earnings": [
-{
-"t": "ACN",
-"name": "Accenture plc",
-"date": "2026-12-17",
-"time": "bmo",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 3.9376,
-"rev_est": 19339269310.0
-},
-{
-"t": "MU",
-"name": "Micron Technology, Inc.",
-"date": "2026-12-17",
-"time": "amc",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 38.444,
-"rev_est": 62160857510.0
-},
 {
 "t": "CCL",
 "name": "Carnival Corporation Ltd.",
@@ -89,8 +69,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.7418,
-"rev_est": 9982030200.0
+"eps_est": 0.7398,
+"rev_est": 9975587430.0
 },
 {
 "t": "BKR",
@@ -99,8 +79,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.6794,
-"rev_est": 8283681610.0
+"eps_est": 0.6795,
+"rev_est": 8282346410.0
 },
 {
 "t": "BA",
@@ -148,7 +128,7 @@
 "date": "2027-01-26",
 "time": "bmo",
 "source": "yfinance",
-"confirmed": false,
+"confirmed": true,
 "eps_est": 7.945,
 "rev_est": 12202146980.0
 },
@@ -179,8 +159,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 118053.94,
-"rev_est": 129876641910000.0
+"eps_est": 118226.82,
+"rev_est": 129961435120000.0
 },
 {
 "t": "005930.KS",
@@ -189,8 +169,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 16447.146,
-"rev_est": 222687397110000.0
+"eps_est": 16346.678,
+"rev_est": 222150525110000.0
 },
 {
 "t": "ASML",
@@ -350,7 +330,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.998,
-"rev_est": 10377633480.0
+"rev_est": 10342383480.0
 },
 {
 "t": "BX",
@@ -409,8 +389,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 1.1524,
-"rev_est": 37113974550.0
+"eps_est": 1.1565,
+"rev_est": 37113680430.0
 },
 {
 "t": "WDC",
@@ -450,8 +430,16 @@
 "date": "2027-01-22"
 },
 {
+"t": "T",
+"date": "2027-01-11"
+},
+{
 "t": "AVGO",
 "date": "2026-12-21"
+},
+{
+"t": "CAT",
+"date": "2027-01-22"
 },
 {
 "t": "DELL",
@@ -500,10 +488,6 @@
 {
 "t": "RCL",
 "date": "2026-12-24"
-},
-{
-"t": "CRM",
-"date": "2026-12-17"
 },
 {
 "t": "VZ",
