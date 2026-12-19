@@ -1,17 +1,7 @@
 {
-"generated_at": "2026-12-18T04:04:04+00:00",
+"generated_at": "2026-12-19T04:03:37+00:00",
 "horizon_days": 45,
 "earnings": [
-{
-"t": "CCL",
-"name": "Carnival Corporation Ltd.",
-"date": "2026-12-18",
-"time": "bmo",
-"source": "yfinance",
-"confirmed": true,
-"eps_est": 0.2222,
-"rev_est": 6470053350.0
-},
 {
 "t": "APLD",
 "name": "Applied Digital Corporation",
@@ -40,7 +30,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 5.1641,
-"rev_est": 1711756495810.0
+"rev_est": 1711868195920.0
 },
 {
 "t": "TDY",
@@ -50,7 +40,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 6.7371,
-"rev_est": 1723910040.0
+"rev_est": 1723880040.0
 },
 {
 "t": "GE",
@@ -69,8 +59,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.7398,
-"rev_est": 9975587430.0
+"eps_est": 0.7389,
+"rev_est": 9973309660.0
 },
 {
 "t": "BKR",
@@ -80,7 +70,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 0.6795,
-"rev_est": 8282346410.0
+"rev_est": 8294646409.0
 },
 {
 "t": "BA",
@@ -269,8 +259,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 0.541,
-"rev_est": 34674689750.0
+"eps_est": 0.5421,
+"rev_est": 34683334140.0
 },
 {
 "t": "TEVA",
@@ -289,8 +279,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.5069,
-"rev_est": 29050181190.0
+"eps_est": 0.5015,
+"rev_est": 29089947860.0
 },
 {
 "t": "UMC",
@@ -370,7 +360,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 2.585,
-"rev_est": 25480198120.0
+"rev_est": 25506480580.0
 },
 {
 "t": "VLO",
@@ -409,7 +399,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 5.5015,
+"eps_est": 5.5016,
 "rev_est": 65510724500.0
 },
 {
@@ -421,6 +411,76 @@
 "confirmed": false,
 "eps_est": 3.9635,
 "rev_est": 121566286720.0
+},
+{
+"t": "AMD",
+"name": "Advanced Micro Devices, Inc.",
+"date": "2027-02-02",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 2.9324,
+"rev_est": 17056738549.0
+},
+{
+"t": "CAT",
+"name": "Caterpillar, Inc.",
+"date": "2027-02-02",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 6.4752,
+"rev_est": 20743064820.0
+},
+{
+"t": "ETN",
+"name": "Eaton Corporation, PLC",
+"date": "2027-02-02",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 4.144,
+"rev_est": 8807776420.0
+},
+{
+"t": "MPC",
+"name": "Marathon Petroleum Corporation",
+"date": "2027-02-02",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 18.6142,
+"rev_est": 43058235780.0
+},
+{
+"t": "PSX",
+"name": "Phillips 66",
+"date": "2027-02-02",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 10.0783,
+"rev_est": 44557327500.0
+},
+{
+"t": "SMCI",
+"name": "Super Micro Computer, Inc.",
+"date": "2027-02-02",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1.7811,
+"rev_est": 20453681600.0
+},
+{
+"t": "WEC",
+"name": "WEC Energy Group, Inc.",
+"date": "2027-02-02",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 1.1173,
+"rev_est": 2824166860.0
 }
 ],
 "macro": [],
