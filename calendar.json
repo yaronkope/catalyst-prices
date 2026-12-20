@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T04:03:37+00:00",
+"generated_at": "2026-12-20T04:04:14+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -60,7 +60,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 0.7389,
-"rev_est": 9973309660.0
+"rev_est": 9971451250.0
 },
 {
 "t": "BKR",
@@ -89,7 +89,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 0.6367,
+"eps_est": 0.6371,
 "rev_est": 5723906530.0
 },
 {
@@ -130,7 +130,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 3.5608,
-"rev_est": 4664946430.0
+"rev_est": 4664749110.0
 },
 {
 "t": "RTX",
@@ -239,8 +239,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 4.853,
-"rev_est": 96690191080.0
+"eps_est": 4.8509,
+"rev_est": 96665390130.0
 },
 {
 "t": "NOW",
@@ -260,7 +260,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.5421,
-"rev_est": 34683334140.0
+"rev_est": 34682582510.0
 },
 {
 "t": "TEVA",
@@ -320,7 +320,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.998,
-"rev_est": 10342383480.0
+"rev_est": 10370133480.0
 },
 {
 "t": "BX",
@@ -360,7 +360,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 2.585,
-"rev_est": 25506480580.0
+"rev_est": 25505755000.0
 },
 {
 "t": "VLO",
@@ -369,8 +369,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 17.6926,
-"rev_est": 42163635790.0
+"eps_est": 17.5207,
+"rev_est": 42079635790.0
 },
 {
 "t": "VZ",
@@ -380,7 +380,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 1.1565,
-"rev_est": 37113680430.0
+"rev_est": 37117439310.0
 },
 {
 "t": "WDC",
@@ -409,8 +409,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 3.9635,
-"rev_est": 121566286720.0
+"eps_est": 3.9646,
+"rev_est": 122268186720.0
 },
 {
 "t": "AMD",
@@ -439,8 +439,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 4.144,
-"rev_est": 8807776420.0
+"eps_est": 4.1443,
+"rev_est": 8807487600.0
 },
 {
 "t": "MPC",
@@ -459,8 +459,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 10.0783,
-"rev_est": 44557327500.0
+"eps_est": 9.9999,
+"rev_est": 44538660840.0
 },
 {
 "t": "SMCI",
@@ -481,6 +481,56 @@
 "confirmed": true,
 "eps_est": 1.1173,
 "rev_est": 2824166860.0
+},
+{
+"t": "ARM",
+"name": "Arm Holdings plc",
+"date": "2027-02-03",
+"time": "amc",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 0.5635,
+"rev_est": 1538284740.0
+},
+{
+"t": "CTSH",
+"name": "Cognizant Technology Solutions ",
+"date": "2027-02-03",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1.5041,
+"rev_est": 5544998050.0
+},
+{
+"t": "DSY.PA",
+"name": "DASSAULT SYSTEMES",
+"date": "2027-02-03",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 0.4338,
+"rev_est": 1827756320.0
+},
+{
+"t": "GOOGL",
+"name": "Alphabet Inc.",
+"date": "2027-02-03",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 3.2487,
+"rev_est": 142267911850.0
+},
+{
+"t": "QCOM",
+"name": "QUALCOMM Incorporated",
+"date": "2027-02-03",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 2.2546,
+"rev_est": 10821305400.0
 }
 ],
 "macro": [],
@@ -516,6 +566,10 @@
 {
 "t": "GE",
 "date": "2026-12-28"
+},
+{
+"t": "GEV",
+"date": "2027-01-12"
 },
 {
 "t": "GD",
@@ -556,6 +610,10 @@
 {
 "t": "VST",
 "date": "2026-12-22"
+},
+{
+"t": "XEL",
+"date": "2026-12-28"
 }
 ],
 "errors": []
