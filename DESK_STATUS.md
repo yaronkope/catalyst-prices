@@ -1,16 +1,16 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-21 23:01Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-21 23:16Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 202/202 quotes; 0 errors |
-| candidates.json | 15 | 45 | ✅ | 80 movers, market post; 0 errors |
-| news.json | 20 | 45 | ✅ | 313 items (183 tagged = 58%), sources ok 26/26; 0 errors |
-| gnews.json | 57 | 180 | ✅ | 178 entities; 4 errors |
-| closes.json | 107 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 1138 | 1560 | ✅ | 63 earnings (20 confirmed), 0 macro; 0 errors |
-| movers.json | 87 | 1200 | ✅ | session 2026-12-21 (final), 19 movers >=10%, 17 outside tickers.txt; 0 errors |
+| candidates.json | 10 | 45 | ✅ | 78 movers, market post; 0 errors |
+| news.json | 15 | 45 | ✅ | 314 items (191 tagged = 61%), sources ok 26/26; 0 errors |
+| gnews.json | 72 | 180 | ✅ | 178 entities; 4 errors |
+| closes.json | 122 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 1153 | 1560 | ✅ | 63 earnings (20 confirmed), 0 macro; 0 errors |
+| movers.json | 102 | 1200 | ✅ | session 2026-12-21 (final), 19 movers >=10%, 17 outside tickers.txt; 0 errors |
 
 ## Notes from Claude Code
 
