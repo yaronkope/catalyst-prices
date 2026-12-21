@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T04:04:14+00:00",
+"generated_at": "2026-12-21T04:03:49+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -531,6 +531,106 @@
 "confirmed": false,
 "eps_est": 2.2546,
 "rev_est": 10821305400.0
+},
+{
+"t": "AMZN",
+"name": "Amazon.com, Inc.",
+"date": "2027-02-04",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 2.4911,
+"rev_est": 245001670860.0
+},
+{
+"t": "BE",
+"name": "Bloom Energy Corporation",
+"date": "2027-02-04",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1.1176,
+"rev_est": 1462074060.0
+},
+{
+"t": "CLSK",
+"name": "CleanSpark, Inc.",
+"date": "2027-02-04",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": -0.43,
+"rev_est": 110778380.0
+},
+{
+"t": "CMI",
+"name": "Cummins Inc.",
+"date": "2027-02-04",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 7.7515,
+"rev_est": 9802617490.0
+},
+{
+"t": "COP",
+"name": "ConocoPhillips",
+"date": "2027-02-04",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 3.5421,
+"rev_est": 19985300380.0
+},
+{
+"t": "FTNT",
+"name": "Fortinet, Inc.",
+"date": "2027-02-04",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.9401,
+"rev_est": 2200298890.0
+},
+{
+"t": "IREN",
+"name": "IREN LIMITED",
+"date": "2027-02-04",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": -1.315,
+"rev_est": 284601290.0
+},
+{
+"t": "MSTR",
+"name": "Strategy Inc",
+"date": "2027-02-04",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": -0.94,
+"rev_est": 128283610.0
+},
+{
+"t": "OWL",
+"name": "Blue Owl Capital Inc.",
+"date": "2027-02-04",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.2423,
+"rev_est": 746681870.0
+},
+{
+"t": "XEL",
+"name": "Xcel Energy Inc.",
+"date": "2027-02-04",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.8006,
+"rev_est": 4086697430.0
 }
 ],
 "macro": [],
