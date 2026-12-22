@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T04:03:49+00:00",
+"generated_at": "2026-12-22T04:04:02+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -9,8 +9,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": -0.2198,
-"rev_est": 162127250.0
+"eps_est": -0.2224,
+"rev_est": 165194460.0
 },
 {
 "t": "INFY",
@@ -69,8 +69,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.6795,
-"rev_est": 8294646409.0
+"eps_est": 0.6745,
+"rev_est": 8297021409.0
 },
 {
 "t": "BA",
@@ -89,7 +89,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 0.6371,
+"eps_est": 0.6373,
 "rev_est": 5723906530.0
 },
 {
@@ -129,7 +129,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 3.5608,
+"eps_est": 3.5631,
 "rev_est": 4664749110.0
 },
 {
@@ -199,8 +199,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 2.494,
-"rev_est": 44878912510.0
+"eps_est": 2.4921,
+"rev_est": 44969675010.0
 },
 {
 "t": "LBRT",
@@ -230,7 +230,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 8.7188,
-"rev_est": 75172740390.0
+"rev_est": 75172731880.0
 },
 {
 "t": "MSFT",
@@ -279,8 +279,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.5015,
-"rev_est": 29089947860.0
+"eps_est": 0.5023,
+"rev_est": 29105940100.0
 },
 {
 "t": "UMC",
@@ -569,8 +569,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 7.7515,
-"rev_est": 9802617490.0
+"eps_est": 7.6991,
+"rev_est": 9803188920.0
 },
 {
 "t": "COP",
@@ -631,6 +631,26 @@
 "confirmed": false,
 "eps_est": 0.8006,
 "rev_est": 4086697430.0
+},
+{
+"t": "8035.T",
+"name": "TOKYO ELECTRON",
+"date": "2027-02-05",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 101.05,
+"rev_est": 962044422260.0
+},
+{
+"t": "SAAB-B.ST",
+"name": "SAAB AB ser. B",
+"date": "2027-02-05",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 5.7947,
+"rev_est": 34043871430.0
 }
 ],
 "macro": [],
@@ -644,20 +664,12 @@
 "date": "2027-01-11"
 },
 {
-"t": "AVGO",
-"date": "2026-12-21"
-},
-{
 "t": "CAT",
 "date": "2027-01-22"
 },
 {
 "t": "DELL",
 "date": "2027-01-19"
-},
-{
-"t": "ESLT",
-"date": "2026-12-21"
 },
 {
 "t": "EOG",
