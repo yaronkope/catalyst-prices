@@ -1,14 +1,14 @@
 {
-"generated_at": "2026-12-22T04:04:02+00:00",
+"generated_at": "2026-12-23T04:04:07+00:00",
 "horizon_days": 45,
 "earnings": [
 {
 "t": "APLD",
 "name": "Applied Digital Corporation",
-"date": "2027-01-06",
+"date": "2027-01-07",
 "time": "amc",
 "source": "yfinance",
-"confirmed": false,
+"confirmed": true,
 "eps_est": -0.2224,
 "rev_est": 165194460.0
 },
@@ -58,8 +58,8 @@
 "date": "2027-01-22",
 "time": "bmo",
 "source": "yfinance",
-"confirmed": false,
-"eps_est": 0.7389,
+"confirmed": true,
+"eps_est": 0.7365,
 "rev_est": 9971451250.0
 },
 {
@@ -99,8 +99,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 2.4155,
-"rev_est": 26376314030.0
+"eps_est": 2.3593,
+"rev_est": 26376247360.0
 },
 {
 "t": "LMT",
@@ -160,7 +160,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 16346.678,
-"rev_est": 222150525110000.0
+"rev_est": 221790976300000.0
 },
 {
 "t": "ASML",
@@ -219,8 +219,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 2.3494,
-"rev_est": 8643520980.0
+"eps_est": 2.3502,
+"rev_est": 8645369720.0
 },
 {
 "t": "META",
@@ -230,7 +230,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 8.7188,
-"rev_est": 75172731880.0
+"rev_est": 75193859560.0
 },
 {
 "t": "MSFT",
@@ -269,8 +269,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 0.6614,
-"rev_est": 4268165300.0
+"eps_est": 0.6605,
+"rev_est": 4267165300.0
 },
 {
 "t": "TSLA",
@@ -279,8 +279,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.5023,
-"rev_est": 29105940100.0
+"eps_est": 0.5039,
+"rev_est": 29129106770.0
 },
 {
 "t": "UMC",
@@ -379,8 +379,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 1.1565,
-"rev_est": 37117439310.0
+"eps_est": 1.1562,
+"rev_est": 37117334550.0
 },
 {
 "t": "WDC",
@@ -419,7 +419,7 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 2.9324,
+"eps_est": 2.9376,
 "rev_est": 17056738549.0
 },
 {
@@ -520,7 +520,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 3.2487,
-"rev_est": 142267911850.0
+"rev_est": 142259825570.0
 },
 {
 "t": "QCOM",
@@ -529,8 +529,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 2.2546,
-"rev_est": 10821305400.0
+"eps_est": 2.2662,
+"rev_est": 10832793650.0
 },
 {
 "t": "AMZN",
@@ -560,7 +560,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": -0.43,
-"rev_est": 110778380.0
+"rev_est": 108796570.0
 },
 {
 "t": "CMI",
@@ -688,10 +688,6 @@
 "date": "2027-01-15"
 },
 {
-"t": "GFS",
-"date": "2026-12-22"
-},
-{
 "t": "MRVL",
 "date": "2027-01-08"
 },
@@ -718,10 +714,6 @@
 {
 "t": "VZ",
 "date": "2027-01-08"
-},
-{
-"t": "VST",
-"date": "2026-12-22"
 },
 {
 "t": "XEL",
