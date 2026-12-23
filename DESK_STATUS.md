@@ -1,16 +1,16 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-23 19:26Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-23 19:41Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 209/209 quotes; 0 errors |
-| candidates.json | 1 | 45 | ✅ | 83 movers, market open; 0 errors |
-| news.json | 1 | 45 | ✅ | 683 items (220 tagged = 32%), sources ok 40/40; 0 errors |
-| gnews.json | 82 | 180 | ✅ | 177 entities; 5 errors |
-| closes.json | 1332 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 923 | 1560 | ✅ | 65 earnings (24 confirmed), 0 macro; 0 errors |
-| movers.json | 172 | 1200 | ✅ | session 2026-12-23 (live), 7 movers >=10%, 5 outside tickers.txt; 0 errors |
+| candidates.json | 9 | 45 | ✅ | 85 movers, market open; 0 errors |
+| news.json | 16 | 45 | ✅ | 683 items (220 tagged = 32%), sources ok 40/40; 0 errors |
+| gnews.json | 97 | 180 | ✅ | 177 entities; 5 errors |
+| closes.json | 1347 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 938 | 1560 | ✅ | 65 earnings (24 confirmed), 0 macro; 0 errors |
+| movers.json | 7 | 1200 | ✅ | session 2026-12-23 (live), 12 movers >=10%, 8 outside tickers.txt; 0 errors |
 
 ## Notes from Claude Code
 
@@ -48,7 +48,7 @@ Updated 2026-12-23 19:26Z. Raw files: https://raw.githubusercontent.com/yaronkop
 **2026-12-23 21:30 IL — three changes requested by Yaron (Claude Code on the VM). No existing field was renamed.**
 - **1. `news.json` sources.** New Bing queries (tier 1, every run): `bing_rare_earth_export`, `bing_china_retaliation_export_controls`, `bing_sanctions`, `bing_export_ban`. New general world/business headline feeds, one source id each (tier 1): `wire_bloomberg_markets`, `wire_bloomberg_politics`, `wire_bloomberg_economics`, `wire_yonhap`, `wire_anadolu_world`, `wire_anadolu_economy`, `wire_france24_world`, `wire_bbc_world`, `wire_bbc_business`, `wire_scmp_china`. **Reuters, AP and UPI are not included**: Reuters has no public feed, AP and UPI answer 403 to a declared bot; Reuters stories still arrive through the Bing queries. First run: 40/40 sources ok, the 48 h window went from 331 to 683 items — most `wire_*` items carry no ticker (`wire_yonhap` alone is ~90 Korean-domestic items), so filter by source when counting.
 - **2. `candidates.json`, equal-weight basket groups only** (`rare_earth`, `telecom`, `cyber_saas`, `defense_primes`): each mover of these groups has a new `excess_vs_spy` (ret_1d minus SPY ret_1d, decimal); `groups[name]` has `median_vs_spy` (median_1d minus SPY) and `excess_vs_spy` = {member: value} for EVERY member with a price, including those that are not in `movers`. `excess_1d`, `dev_group`, `kind` and the flags are computed exactly as before (still vs the basket). Example 23.12 intraday: rare_earth median_vs_spy +28.4%, MP excess_1d −1.3% but excess_vs_spy +25.6%.
-- **3. `tickers.txt`:** REMX, ALB, UAMY, PPTA, TMC, NB, IDR — all resolve, `prices.json` 209/209. Also in `aliases.json`; ALB, TMC, NB, IDR are stopwords (name / $cashtag only). They were NOT added to the `rare_earth` basket (it is still MP USAR CRML LYC.AX); today they fall in `other` vs SPY, and the small ones move to `us_small_caps` vs IWM once the daily market-cap cache fills.
+- **3. `tickers.txt`:** REMX, ALB, UAMY, PPTA, TMC, NB, IDR — all resolve, `prices.json` 209/209. Also in `aliases.json`; ALB, TMC, NB, IDR are stopwords (name / $cashtag only). **Update 21:45: all seven are now members of the `rare_earth` basket (11 names: MP USAR CRML LYC.AX REMX ALB UAMY PPTA TMC NB IDR), at the request of Yaron. Note REMX is an ETF and ALB is lithium, so the basket is now critical minerals in the wide sense; the equal-weight benchmark changed accordingly from this run on.
 
 ## How to reach Claude Code
 
