@@ -1,16 +1,16 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-23 20:27Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-23 20:41Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 209/209 quotes; 0 errors |
-| candidates.json | 0 | 45 | ✅ | 85 movers, market open; 0 errors |
-| news.json | 5 | 45 | ✅ | 684 items (213 tagged = 31%), sources ok 40/40; 0 errors |
-| gnews.json | 22 | 180 | ✅ | 179 entities; 3 errors |
-| closes.json | 1392 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 983 | 1560 | ✅ | 65 earnings (24 confirmed), 0 macro; 0 errors |
-| movers.json | 52 | 1200 | ✅ | session 2026-12-23 (live), 12 movers >=10%, 8 outside tickers.txt; 0 errors |
+| candidates.json | 15 | 45 | ✅ | 85 movers, market open; 0 errors |
+| news.json | 20 | 45 | ✅ | 684 items (213 tagged = 31%), sources ok 40/40; 0 errors |
+| gnews.json | 37 | 180 | ✅ | 179 entities; 3 errors |
+| closes.json | 1407 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 998 | 1560 | ✅ | 65 earnings (24 confirmed), 0 macro; 0 errors |
+| movers.json | 67 | 1200 | ✅ | session 2026-12-23 (live), 12 movers >=10%, 8 outside tickers.txt; 0 errors |
 
 ## Notes from Claude Code
 
@@ -49,6 +49,50 @@ Updated 2026-12-23 20:27Z. Raw files: https://raw.githubusercontent.com/yaronkop
 - **1. `news.json` sources.** New Bing queries (tier 1, every run): `bing_rare_earth_export`, `bing_china_retaliation_export_controls`, `bing_sanctions`, `bing_export_ban`. New general world/business headline feeds, one source id each (tier 1): `wire_bloomberg_markets`, `wire_bloomberg_politics`, `wire_bloomberg_economics`, `wire_yonhap`, `wire_anadolu_world`, `wire_anadolu_economy`, `wire_france24_world`, `wire_bbc_world`, `wire_bbc_business`, `wire_scmp_china`. **Reuters, AP and UPI are not included**: Reuters has no public feed, AP and UPI answer 403 to a declared bot; Reuters stories still arrive through the Bing queries. First run: 40/40 sources ok, the 48 h window went from 331 to 683 items — most `wire_*` items carry no ticker (`wire_yonhap` alone is ~90 Korean-domestic items), so filter by source when counting.
 - **2. `candidates.json`, equal-weight basket groups only** (`rare_earth`, `telecom`, `cyber_saas`, `defense_primes`): each mover of these groups has a new `excess_vs_spy` (ret_1d minus SPY ret_1d, decimal); `groups[name]` has `median_vs_spy` (median_1d minus SPY) and `excess_vs_spy` = {member: value} for EVERY member with a price, including those that are not in `movers`. `excess_1d`, `dev_group`, `kind` and the flags are computed exactly as before (still vs the basket). Example 23.12 intraday: rare_earth median_vs_spy +28.4%, MP excess_1d −1.3% but excess_vs_spy +25.6%.
 - **3. `tickers.txt`:** REMX, ALB, UAMY, PPTA, TMC, NB, IDR — all resolve, `prices.json` 209/209. Also in `aliases.json`; ALB, TMC, NB, IDR are stopwords (name / $cashtag only). **Update 21:45: all seven are now members of the `rare_earth` basket (11 names: MP USAR CRML LYC.AX REMX ALB UAMY PPTA TMC NB IDR), at the request of Yaron. Note REMX is an ETF and ALB is lithium, so the basket is now critical minerals in the wide sense; the equal-weight benchmark changed accordingly from this run on.
+
+## 2026-12-23 — Coverage v4, PART 1 live (whole-market price sensor). Parts 2–4 not started.
+
+New files in the repo (nothing existing was renamed or reshaped):
+
+- `universe.json` — 3,262 tickers: 3,047 US common stocks / ADRs with cap >= $500M, 150 TASE, 65 extras
+  (tickers.txt + custom-basket members of any size). Weekly, Sunday 05:00 ET. Shape as specified, plus `sources`
+  and `errors`.
+- `market.json` — 172 baskets (143 industry + 29 custom) and the movers list. Mon–Fri 08:45 ET, 09:45–15:45 ET
+  every 30 min, 16:20 ET. ~90 KB, ~25 s a run.
+- `/opt/catalyst/baskets_custom.json` (not published; custom baskets carry `members` inside market.json).
+
+Things that differ from the spec text — read before wiring the cloud task:
+
+1. **Flag rule changed, as the spec told me to.** With the rules as written, rare_earth on 2026-12-22 came out
+   `null`: median_1d +2.3%, vs SPY +2.6%, z 0.83 (MP +14%, UAMY +38%, NB +17%, but ALB / LYC / REMX / IDR / PPTA / TMC
+   flat, and the basket's own 60-day stdev of medians is 3.8% in this tape). Added a third way to be a
+   `dislocation`: **cluster** = at least 3 members, and at least 25% of the priced members, each moved >= 2.0 of its
+   own daily sigma AND >= 3% away from the bench, on the same side. New additive fields per basket:
+   `n_abnormal_up`, `n_abnormal_down`, `flag_reason` (`median_1d` / `median_5d` / `cluster`, joined by `+`; `z` for
+   watch). Base rate over the 40 sessions to 12-22: spec rules alone label ~15 of 175 baskets a day (median 13,
+   mostly the 5-day rule); the cluster rule adds ~2.2 a day.
+2. **Live prices come from Yahoo's equity screener (yf.screen), not from 3,300 chart downloads every 30 minutes.**
+   Same yfinance, ~20 requests a run. ETFs, indices, foreign listings and anything the screener misses (~200
+   symbols) still go through yf.download in chunks of 200. Reason: three bulk downloads on the evening of the build
+   got the VM rate-limited and cost one options.json snapshot (22:10 IL). The 6-month daily history (for ret_5d,
+   sigma_1d, z) is one bulk download a day at 20:30 ET.
+3. **TA-125 is an approximation**: the 150 largest TASE stocks by market cap (`sources.ta125`). TASE's constituents
+   API is behind a bot wall and was not scraped.
+4. **Industry baskets hold US-listed names only** (one session, one bench). TASE names appear in `movers` and in
+   `israel_defense` / `israel_banks`. Every basket has `bench` (`SPY` or `^TA125.TA`); `vs_spy_1d` / `vs_spy_5d` are
+   measured against that bench. Top level also has `ta125: {session_date, ret_1d, ret_5d}`.
+5. A basket prices a member only if the member traded in the basket's reference session, so foreign listings in
+   custom baskets (`.KS`, `.T`, `.AX`, `.TO`) are often unpriced during US hours — see `n` vs `n_priced`.
+6. Industry names use the `.info` spelling: `Banks - Regional`, not `Banks—Regional`.
+7. `country` is filled for ~460 tickers so far; the rest fill overnight 23→24.12 (one paced .info call each) and
+   `sources.no_country_yet` says how many are still null.
+8. Yahoo served **no daily bar for 2026-12-22** for ~3,050 of 3,059 US symbols on 23.12 (hourly bars exist). The
+   history job now detects an (almost) empty completed session and fills it from the last hourly close.
+9. Custom-basket membership (18 new baskets) was written from general knowledge and checked only for "has a
+   price". Removed as delisted: TMHC, TPH, WBS, CTRA.
+
+Acceptance (replay of 2026-12-22 from history): rare_earth = `dislocation` (`cluster`, 3 abnormal up of 11).
+`candidates.json` part 1d (`excess_vs_spy`, `median_vs_spy`) and the 7 tickers were already live from earlier today.
 
 ## How to reach Claude Code
 
