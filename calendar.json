@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T04:04:07+00:00",
+"generated_at": "2026-12-24T04:04:39+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -20,7 +20,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.197,
-"rev_est": 487055538890.0
+"rev_est": 486313502970.0
 },
 {
 "t": "TSM",
@@ -60,7 +60,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.7365,
-"rev_est": 9971451250.0
+"rev_est": 9971378690.0
 },
 {
 "t": "BKR",
@@ -109,8 +109,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 8.3384,
-"rev_est": 22654193310.0
+"eps_est": 8.3221,
+"rev_est": 22641035420.0
 },
 {
 "t": "NOC",
@@ -119,7 +119,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 7.945,
+"eps_est": 7.9682,
 "rev_est": 12202146980.0
 },
 {
@@ -139,7 +139,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 1.8317,
+"eps_est": 1.8316,
 "rev_est": 25885408440.0
 },
 {
@@ -259,8 +259,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 0.5421,
-"rev_est": 34682582510.0
+"eps_est": 0.5422,
+"rev_est": 34681145010.0
 },
 {
 "t": "TEVA",
@@ -453,6 +453,16 @@
 "rev_est": 43058235780.0
 },
 {
+"t": "NB",
+"name": "NioCorp Developments Ltd.",
+"date": "2027-02-02",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": -0.03,
+"rev_est": 0.0
+},
+{
 "t": "PSX",
 "name": "Phillips 66",
 "date": "2027-02-02",
@@ -499,7 +509,7 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 1.5041,
+"eps_est": 1.5048,
 "rev_est": 5544998050.0
 },
 {
