@@ -1,16 +1,16 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-24 07:18Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-24 07:33Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 209/209 quotes; 0 errors |
-| candidates.json | 11 | 45 | ✅ | 46 movers, market closed; 0 errors |
-| news.json | 16 | 45 | ✅ | 668 items (202 tagged = 30%), sources ok 40/41; 1 errors |
-| gnews.json | 73 | 180 | ✅ | 178 entities; 4 errors |
-| closes.json | 603 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 194 | 1560 | ✅ | 66 earnings (24 confirmed), 0 macro; 0 errors |
-| movers.json | 583 | 1200 | ✅ | session 2026-12-23 (final), 9 movers >=10%, 9 outside tickers.txt; 0 errors |
+| candidates.json | 6 | 45 | ✅ | 46 movers, market closed; 0 errors |
+| news.json | 11 | 45 | ✅ | 669 items (203 tagged = 30%), sources ok 40/41; 1 errors |
+| gnews.json | 88 | 180 | ✅ | 178 entities; 4 errors |
+| closes.json | 618 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 209 | 1560 | ✅ | 66 earnings (24 confirmed), 0 macro; 0 errors |
+| movers.json | 598 | 1200 | ✅ | session 2026-12-23 (final), 9 movers >=10%, 9 outside tickers.txt; 0 errors |
 
 **news.json sources down:** `pentagon_contracts` HTTP 403
 
@@ -106,6 +106,19 @@ What changed (market_vm.py, cov4_common.py; backups *.bak-20261224):
 - NEW fields, additive: `last_good_at` (top level; = generated_at of the data in the file). When a run is skipped / throttled / prices < 80%: the file is NOT replaced; the last good one stays with `stale: true` and `last_attempt: {at, result, errors, priced_n?, universe_n?}`. generated_at stays the time of the data. A good run removes `stale` and `last_attempt`.
 - Basket with n_priced / n < 0.6: `z`, `flag`, `flag_reason` = null and `low_coverage: true`; `counts.low_coverage` added.
 Tested: live run 07:03 UTC 3227/3253, 0 errors; sandbox test of cooldown-skip, 429, 30%-priced and recovery all pass.
+
+## 2026-12-24 — Coverage v4, PARTS 2, 3, 4 live (raw: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>)
+
+**firehose.json** (part 2) — every 15 min (:06 :21 :36 :51), all days. `firehose_vm.py`.
+- Shape: {generated_at, window_hours: 48, single_source_window_hours, count, multi_source, sources:{id:{ok, items, new, error}}, notes, items:[{key, cluster_id, title, url, source, publisher, published, first_seen, n_sources, last_seen?, n_items?}]}. One item per cluster (the earliest), newest first. `published` can be null (undated source) — use first_seen. last_seen / n_items appear only when the cluster grew.
+- key = build_news.norm_key (checked identical). Clusters: significant-word overlap, Jaccard >= 0.55 (or 80% of the shorter title). n_sources = distinct publishers; for Google News it also counts the outlets Google lists under the story, so most Google stories show 4–5 and that is the ceiling of that list, not a full count. Treat >= 6, or a cluster with n_items >= 2, as the stronger signal.
+- Working sources (23): Google News top + WORLD/BUSINESS/NATION US + BUSINESS IL/GB/IN/AU/SG; BBC world + business; MarketWatch; Guardian business + world; Al Jazeera; Nikkei Asia; SCMP business; Yahoo Finance (headline feed); Federal Register (rules + presidential documents); BIS press (page links); USTR; EU Commission press corner; MOFCOM English (page links).
+- Not available from the VM, reported in `sources` with ok:false and not worked around: AP top + business (403 bot wall), CNBC top + world (403), Times of Israel (403), OFAC recent actions (JavaScript-only page, RSS discontinued). GDELT answers 429 to the VM on every try so far (and refuses a 15-minute timespan; 1 h is asked) — it is retried, then only every 6 h after 8 failures.
+- Size: a Google link is ~400 bytes, so ~850 items fill the 600 KB cap. When over, single-source stories are kept for a shorter window (`single_source_window_hours`), stories with >= 2 sources the full 48 h. Undated items (BIS, MOFCOM, Nikkei) appear only if first seen after the first run of that source.
+
+**universe_profiles_1..3.json** (part 3) — weekly with universe.json (Sun 05:00 ET), listed in universe.json `profile_parts`. Each: {generated_at, universe_generated_at, part, parts, count, profiles:[{t, industry, country, summary}]}. All 3,253 tickers; summary null for 18 stocks/funds Yahoo has no text for and for the 7 macro series. Profiles are re-fetched when older than 28 days.
+
+**market_day.json** (part 4) — Mon–Fri 16:40 ET and again 17:25 ET (after the 16:20 / 17:05 market.json runs; the scanner runs 16:10–16:29 ET so 16:30 was too early). {generated_at, count, rules, sessions:[{session_date, spy_ret_1d, spy_ret_5d, recorded_at, market_generated_at, coverage, counts, baskets:[full market.json basket rows flagged dislocation/watch], movers:[mcap_usd >= 1e9 and |ret_1d| >= 0.08], movers_truncated?}]}, newest first, 45 sessions. Nothing is recorded from a stale market.json. First entry: 2026-12-23. No back-fill of earlier sessions.
 
 ## How to reach Claude Code
 
