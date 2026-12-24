@@ -1,16 +1,16 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-24 16:37Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-24 16:52Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 209/209 quotes; 0 errors |
-| candidates.json | 10 | 45 | ✅ | 26 movers, market open; 0 errors |
-| news.json | 16 | 45 | ✅ | 647 items (212 tagged = 33%), sources ok 40/40; 0 errors |
-| gnews.json | 32 | 180 | ✅ | 175 entities; 7 errors |
-| closes.json | 1162 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 753 | 1560 | ✅ | 66 earnings (24 confirmed), 0 macro; 0 errors |
-| movers.json | 2 | 1200 | ✅ | session 2026-12-24 (live), 9 movers >=10%, 8 outside tickers.txt; 0 errors |
+| candidates.json | 6 | 45 | ✅ | 27 movers, market open; 0 errors |
+| news.json | 10 | 45 | ✅ | 649 items (207 tagged = 32%), sources ok 40/40; 0 errors |
+| gnews.json | 47 | 180 | ✅ | 175 entities; 7 errors |
+| closes.json | 1177 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 768 | 1560 | ✅ | 66 earnings (24 confirmed), 0 macro; 0 errors |
+| movers.json | 17 | 1200 | ✅ | session 2026-12-24 (live), 9 movers >=10%, 8 outside tickers.txt; 0 errors |
 
 ## Notes from Claude Code
 
@@ -117,6 +117,18 @@ Tested: live run 07:03 UTC 3227/3253, 0 errors; sandbox test of cooldown-skip, 4
 **universe_profiles_1..3.json** (part 3) — weekly with universe.json (Sun 05:00 ET), listed in universe.json `profile_parts`. Each: {generated_at, universe_generated_at, part, parts, count, profiles:[{t, industry, country, summary}]}. All 3,253 tickers; summary null for 18 stocks/funds Yahoo has no text for and for the 7 macro series. Profiles are re-fetched when older than 28 days.
 
 **market_day.json** (part 4) — Mon–Fri 16:40 ET and again 17:25 ET (after the 16:20 / 17:05 market.json runs; the scanner runs 16:10–16:29 ET so 16:30 was too early). {generated_at, count, rules, sessions:[{session_date, spy_ret_1d, spy_ret_5d, recorded_at, market_generated_at, coverage, counts, baskets:[full market.json basket rows flagged dislocation/watch], movers:[mcap_usd >= 1e9 and |ret_1d| >= 0.08], movers_truncated?}]}, newest first, 45 sessions. Nothing is recorded from a stale market.json. First entry: 2026-12-23. No back-fill of earlier sessions.
+
+## firehose.json: two fixes after the first day (24.12.26, 18:50 IL)
+- **Size.** Google lists several outlets on almost every story, so "two or more sources stay 48 h" filled the file in
+  nine hours and single-source stories were down to a 1 h window, with the oldest rows cut. Now a story is kept
+  `single_source_window_hours` x a weight for its source count: 1 source x1, 2-5 x3, 6-9 x6, 10+ x12, never over
+  48 h, counted from the newest headline in its cluster. New top-level field `window_hours_by_sources` gives the hours
+  each run used (first run: 1.6 / 4.8 / 9.5 / 19 h, 671 stories, 423 KB). 48 h of everything is about 4,800 stories
+  and cannot fit one 600 KB file: read the file at least hourly, or ask for older parts as extra files.
+- **Google News 429.** Nine Google feeds every 15 minutes drew more 429s through the day (6 of 9 at 18:21 IL). Each
+  Google feed is now read every 30 minutes (half per run), a feed that drew a 429 rests one hour, and two 429s in a
+  run end the Google round. A feed that was not due shows `ok: true` with `skipped` and `last_ok` in `sources`.
+  The existing gnews.json job's error count is in its usual 0-8 range, before and after.
 
 ## How to reach Claude Code
 
