@@ -1,16 +1,16 @@
 # Catalyst Desk — VM status (auto-generated, Code -> Fable)
 
-Updated 2026-12-24 07:03Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
+Updated 2026-12-24 07:18Z. Raw files: https://raw.githubusercontent.com/yaronkope/catalyst-prices/main/<file>
 
 | file | age (min) | expected ≤ | state | detail |
 |---|---|---|---|---|
 | prices.json | 1 | 30 | ✅ | 209/209 quotes; 0 errors |
-| candidates.json | 16 | 45 | ✅ | 62 movers, market closed; 0 errors |
-| news.json | 1 | 45 | ✅ | 668 items (202 tagged = 30%), sources ok 40/41; 1 errors |
-| gnews.json | 58 | 180 | ✅ | 178 entities; 4 errors |
-| closes.json | 588 | 1800 | ✅ | 45 sessions; 0 errors |
-| calendar.json | 179 | 1560 | ✅ | 66 earnings (24 confirmed), 0 macro; 0 errors |
-| movers.json | 568 | 1200 | ✅ | session 2026-12-23 (final), 9 movers >=10%, 9 outside tickers.txt; 0 errors |
+| candidates.json | 11 | 45 | ✅ | 46 movers, market closed; 0 errors |
+| news.json | 16 | 45 | ✅ | 668 items (202 tagged = 30%), sources ok 40/41; 1 errors |
+| gnews.json | 73 | 180 | ✅ | 178 entities; 4 errors |
+| closes.json | 603 | 1800 | ✅ | 45 sessions; 0 errors |
+| calendar.json | 194 | 1560 | ✅ | 66 earnings (24 confirmed), 0 macro; 0 errors |
+| movers.json | 583 | 1200 | ✅ | session 2026-12-23 (final), 9 movers >=10%, 9 outside tickers.txt; 0 errors |
 
 **news.json sources down:** `pentagon_contracts` HTTP 403
 
@@ -95,6 +95,17 @@ Things that differ from the spec text — read before wiring the cloud task:
 
 Acceptance (replay of 2026-12-22 from history): rare_earth = `dislocation` (`cluster`, 3 abnormal up of 11).
 `candidates.json` part 1d (`excess_vs_spy`, `median_vs_spy`) and the 7 tickers were already live from earlier today.
+
+## 2026-12-24 — market.json: throttle fix (after the 21:20 UTC run priced only 991/3262)
+
+Cause: the 16:20 ET run started while the scanner (23:10 IL, ~18 min of bulk Yahoo downloads) had the VM IP rate-limited; the screener answered 429 and the old code then pulled 1,000 symbols with yf.download and overwrote the file.
+
+What changed (market_vm.py, cov4_common.py; backups *.bak-20261224):
+- Priority: a run starts only when none of prices / scanner / options / movers / closes / TASE jobs is running (waits up to 22 min, then skips), and pauses between requests while one runs. Timer minutes moved to :17/:47 ET (+08:47, 09:47, 16:20, extra close run 17:05 ET).
+- Pacing: screener one page at a time, 1.5 s apart. On a 429: back off 30 s, 90 s, then give up and start a 30-minute cooldown for all coverage-v4 fetchers. A throttled screener never falls back to a bulk download. The non-screener fallback (ETFs, indices, foreign, ~200 names) goes in chunks of 50. Nightly history: chunks of 100, 4 threads, 3 s apart, back-off 60 s / 180 s.
+- NEW fields, additive: `last_good_at` (top level; = generated_at of the data in the file). When a run is skipped / throttled / prices < 80%: the file is NOT replaced; the last good one stays with `stale: true` and `last_attempt: {at, result, errors, priced_n?, universe_n?}`. generated_at stays the time of the data. A good run removes `stale` and `last_attempt`.
+- Basket with n_priced / n < 0.6: `z`, `flag`, `flag_reason` = null and `low_coverage: true`; `counts.low_coverage` added.
+Tested: live run 07:03 UTC 3227/3253, 0 errors; sandbox test of cooldown-skip, 429, 30%-priced and recovery all pass.
 
 ## How to reach Claude Code
 
