@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T04:04:39+00:00",
+"generated_at": "2026-12-25T04:06:01+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -20,7 +20,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.197,
-"rev_est": 486313502970.0
+"rev_est": 485626836300.0
 },
 {
 "t": "TSM",
@@ -28,7 +28,7 @@
 "date": "2027-01-14",
 "time": "bmo",
 "source": "yfinance",
-"confirmed": false,
+"confirmed": true,
 "eps_est": 5.1641,
 "rev_est": 1711868195920.0
 },
@@ -69,7 +69,7 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 0.6745,
+"eps_est": 0.6736,
 "rev_est": 8297021409.0
 },
 {
@@ -129,8 +129,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 3.5631,
-"rev_est": 4664749110.0
+"eps_est": 3.5608,
+"rev_est": 4664249110.0
 },
 {
 "t": "RTX",
@@ -219,8 +219,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 2.3502,
-"rev_est": 8645369720.0
+"eps_est": 2.3494,
+"rev_est": 8643520980.0
 },
 {
 "t": "META",
@@ -259,8 +259,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 0.5422,
-"rev_est": 34681145010.0
+"eps_est": 0.5428,
+"rev_est": 34678645010.0
 },
 {
 "t": "TEVA",
@@ -369,8 +369,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 17.5207,
-"rev_est": 42079635790.0
+"eps_est": 17.1182,
+"rev_est": 41442791350.0
 },
 {
 "t": "VZ",
@@ -661,6 +661,16 @@
 "confirmed": true,
 "eps_est": 5.7947,
 "rev_est": 34043871430.0
+},
+{
+"t": "APO",
+"name": "Apollo Global Management, Inc. ",
+"date": "2027-02-08",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 2.3954,
+"rev_est": 1425287500.0
 }
 ],
 "macro": [],
@@ -716,10 +726,6 @@
 {
 "t": "PWR",
 "date": "2027-01-04"
-},
-{
-"t": "RCL",
-"date": "2026-12-24"
 },
 {
 "t": "VZ",
