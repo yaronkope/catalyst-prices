@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T04:06:01+00:00",
+"generated_at": "2026-12-26T04:05:35+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -449,8 +449,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 18.6142,
-"rev_est": 43058235780.0
+"eps_est": 18.6426,
+"rev_est": 42914987990.0
 },
 {
 "t": "NB",
@@ -671,6 +671,56 @@
 "confirmed": false,
 "eps_est": 2.3954,
 "rev_est": 1425287500.0
+},
+{
+"t": "GLXY",
+"name": "Galaxy Digital Inc.",
+"date": "2027-02-09",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": -0.1491,
+"rev_est": 12764485020.0
+},
+{
+"t": "NET",
+"name": "Cloudflare, Inc.",
+"date": "2027-02-09",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.4874,
+"rev_est": 873089200.0
+},
+{
+"t": "PTC",
+"name": "PTC Inc.",
+"date": "2027-02-09",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 2.0401,
+"rev_est": 698218020.0
+},
+{
+"t": "TRMB",
+"name": "Trimble Inc.",
+"date": "2027-02-09",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1.165,
+"rev_est": 1042349000.0
+},
+{
+"t": "WMB",
+"name": "Williams Companies, Inc. (The)",
+"date": "2027-02-09",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.6028,
+"rev_est": 3387561560.0
 }
 ],
 "macro": [],
@@ -714,6 +764,10 @@
 {
 "t": "2454.TW",
 "date": "2027-01-05"
+},
+{
+"t": "MU",
+"date": "2026-12-28"
 },
 {
 "t": "NTR",
