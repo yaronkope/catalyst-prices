@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T04:05:35+00:00",
+"generated_at": "2026-12-27T04:05:41+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -20,7 +20,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.197,
-"rev_est": 485626836300.0
+"rev_est": 485132471530.0
 },
 {
 "t": "TSM",
@@ -721,6 +721,96 @@
 "confirmed": false,
 "eps_est": 0.6028,
 "rev_est": 3387561560.0
+},
+{
+"t": "AEE",
+"name": "Ameren Corporation",
+"date": "2027-02-10",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.6542,
+"rev_est": 1957108770.0
+},
+{
+"t": "ALB",
+"name": "Albemarle Corporation",
+"date": "2027-02-10",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1.1587,
+"rev_est": 1319745780.0
+},
+{
+"t": "F",
+"name": "Ford Motor Company",
+"date": "2027-02-10",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.3444,
+"rev_est": 45913079290.0
+},
+{
+"t": "FSLY",
+"name": "Fastly, Inc.",
+"date": "2027-02-10",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.1711,
+"rev_est": 200515570.0
+},
+{
+"t": "GFS",
+"name": "GlobalFoundries Inc.",
+"date": "2027-02-10",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.5909,
+"rev_est": 2003506390.0
+},
+{
+"t": "LEU",
+"name": "Centrus Energy Corp.",
+"date": "2027-02-10",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1.7706,
+"rev_est": 216633870.0
+},
+{
+"t": "SNDK",
+"name": "Sandisk Corporation",
+"date": "2027-02-10",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 7.1233,
+"rev_est": 12468370610.0
+},
+{
+"t": "TSEM",
+"name": "Tower Semiconductor Ltd.",
+"date": "2027-02-10",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1.3822,
+"rev_est": 601651460.0
+},
+{
+"t": "VRT",
+"name": "Vertiv Holdings, LLC",
+"date": "2027-02-10",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 2.2883,
+"rev_est": 4488780850.0
 }
 ],
 "macro": [],
