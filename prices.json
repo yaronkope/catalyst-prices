@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T07:19:09.259813+00:00",
+"generated_at": "2026-12-28T07:34:23.424576+00:00",
 "source": "yfinance",
 "count": 209,
 "ok": 209,
@@ -368,14 +368,14 @@
 "mcap_usd": 95047394728
 },
 "1211.HK": {
-"price": 55.05,
+"price": 54.85,
 "prev_close": 57.0,
-"move_pct": -3.421,
+"move_pct": -3.772,
 "asof": "2026-12-28T00:00:00+00:00",
 "session_date": "2026-12-28",
 "stale": false,
 "currency": "HKD",
-"ret_5d": 0.00182,
+"ret_5d": -0.00182,
 "mcap_usd": 66306469485
 },
 "CDNS": {
@@ -2051,36 +2051,36 @@
 "mcap_usd": null
 },
 "BZ=F": {
-"price": 88.67,
+"price": 88.04,
 "prev_close": 90.8,
-"move_pct": -2.346,
+"move_pct": -3.04,
 "asof": "2026-12-28T00:00:00+00:00",
 "session_date": "2026-12-28",
 "stale": false,
 "currency": "USD",
-"ret_5d": -0.015,
+"ret_5d": -0.022,
 "mcap_usd": null
 },
 "CL=F": {
-"price": 81.38,
+"price": 80.83,
 "prev_close": 80.93,
-"move_pct": 0.556,
+"move_pct": -0.124,
 "asof": "2026-12-28T00:00:00+00:00",
 "session_date": "2026-12-28",
 "stale": false,
 "currency": "USD",
-"ret_5d": 0.0016,
+"ret_5d": -0.00517,
 "mcap_usd": null
 },
 "NG=F": {
-"price": 2.938,
+"price": 2.927,
 "prev_close": 3.444,
-"move_pct": -14.692,
+"move_pct": -15.012,
 "asof": "2026-12-28T00:00:00+00:00",
 "session_date": "2026-12-28",
 "stale": false,
 "currency": "USD",
-"ret_5d": -0.17726,
+"ret_5d": -0.18034,
 "mcap_usd": null
 },
 "^TNX": {
@@ -2095,25 +2095,25 @@
 "mcap_usd": null
 },
 "BTC-USD": {
-"price": 47725.1016,
+"price": 48051.9102,
 "prev_close": 49236.9883,
-"move_pct": -3.071,
+"move_pct": -2.407,
 "asof": "2026-12-28T00:00:00+00:00",
 "session_date": "2026-12-28",
 "stale": false,
 "currency": "USD",
-"ret_5d": 0.01545,
+"ret_5d": 0.02241,
 "mcap_usd": null
 },
 "ILS=X": {
-"price": 3.3075,
-"prev_close": 3.3371,
-"move_pct": -0.887,
-"asof": "2026-12-24T00:00:00+00:00",
-"session_date": "2026-12-24",
-"stale": true,
+"price": 3.3335,
+"prev_close": 3.3075,
+"move_pct": 0.785,
+"asof": "2026-12-28T00:00:00+00:00",
+"session_date": "2026-12-28",
+"stale": false,
 "currency": "ILS",
-"ret_5d": -0.02405,
+"ret_5d": 0.00055,
 "mcap_usd": null
 },
 "^TA125.TA": {
