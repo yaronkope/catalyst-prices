@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T04:05:41+00:00",
+"generated_at": "2026-12-28T04:06:04+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -811,6 +811,126 @@
 "confirmed": false,
 "eps_est": 2.2883,
 "rev_est": 4488780850.0
+},
+{
+"t": "2454.TW",
+"name": "MEDIATEK INC",
+"date": "2027-02-11",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 25.4122,
+"rev_est": 220148533010.0
+},
+{
+"t": "AMAT",
+"name": "Applied Materials, Inc.",
+"date": "2027-02-11",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 4.3682,
+"rev_est": 11121643790.0
+},
+{
+"t": "BN",
+"name": "Brookfield Corporation Ltd.",
+"date": "2027-02-11",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.73,
+"rev_est": 1886000000.0
+},
+{
+"t": "BTDR",
+"name": "Bitdeer Technologies Group",
+"date": "2027-02-11",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": -0.2267,
+"rev_est": 322469250.0
+},
+{
+"t": "COIN",
+"name": "Coinbase Global, Inc.",
+"date": "2027-02-11",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": -0.107,
+"rev_est": 1276962560.0
+},
+{
+"t": "DLR",
+"name": "Digital Realty Trust, Inc.",
+"date": "2027-02-11",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 0.43,
+"rev_est": 1852510630.0
+},
+{
+"t": "ENR.DE",
+"name": "Siemens Energy AG             N",
+"date": "2027-02-11",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 1.615,
+"rev_est": 11309189670.0
+},
+{
+"t": "MAERSK-B.CO",
+"name": "A.P. Møller - Mærsk B A/S",
+"date": "2027-02-11",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 233.1099,
+"rev_est": 18379506160.0
+},
+{
+"t": "NBIS",
+"name": "Nebius Group N.V.",
+"date": "2027-02-11",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": -0.86,
+"rev_est": 1204957290.0
+},
+{
+"t": "PDN.AX",
+"name": "PALADIN FPO [PDN]",
+"date": "2027-02-11",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": null,
+"rev_est": null
+},
+{
+"t": "RIVN",
+"name": "Rivian Automotive, Inc.",
+"date": "2027-02-11",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": -0.5303,
+"rev_est": 2521021900.0
+},
+{
+"t": "SIE.DE",
+"name": "SIEMENS AG                    N",
+"date": "2027-02-11",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 2.3262,
+"rev_est": 15465110890.0
 }
 ],
 "macro": [],
