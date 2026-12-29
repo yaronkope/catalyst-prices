@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T04:06:04+00:00",
+"generated_at": "2026-12-29T04:03:58+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -61,16 +61,6 @@
 "confirmed": true,
 "eps_est": 0.7365,
 "rev_est": 9971378690.0
-},
-{
-"t": "BKR",
-"name": "Baker Hughes Company",
-"date": "2027-01-25",
-"time": "amc",
-"source": "yfinance",
-"confirmed": false,
-"eps_est": 0.6736,
-"rev_est": 8297021409.0
 },
 {
 "t": "BA",
@@ -173,6 +163,16 @@
 "rev_est": 14815131580.0
 },
 {
+"t": "BKR",
+"name": "Baker Hughes Company",
+"date": "2027-01-27",
+"time": "amc",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 0.6736,
+"rev_est": 8297021409.0
+},
+{
 "t": "GD",
 "name": "General Dynamics Corporation",
 "date": "2027-01-27",
@@ -239,8 +239,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 4.8509,
-"rev_est": 96665390130.0
+"eps_est": 4.848,
+"rev_est": 96641584920.0
 },
 {
 "t": "NOW",
@@ -931,6 +931,16 @@
 "confirmed": true,
 "eps_est": 2.3262,
 "rev_est": 15465110890.0
+},
+{
+"t": "CCJ",
+"name": "Cameco Corporation",
+"date": "2027-02-12",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 0.4,
+"rev_est": 1112989680.0
 }
 ],
 "macro": [],
@@ -956,10 +966,6 @@
 "date": "2027-01-15"
 },
 {
-"t": "GE",
-"date": "2026-12-28"
-},
-{
 "t": "GEV",
 "date": "2027-01-12"
 },
@@ -976,10 +982,6 @@
 "date": "2027-01-05"
 },
 {
-"t": "MU",
-"date": "2026-12-28"
-},
-{
 "t": "NTR",
 "date": "2026-12-31"
 },
@@ -992,12 +994,16 @@
 "date": "2027-01-04"
 },
 {
+"t": "SIE.DE",
+"date": "2027-02-12"
+},
+{
 "t": "VZ",
 "date": "2027-01-08"
 },
 {
-"t": "XEL",
-"date": "2026-12-28"
+"t": "WEC",
+"date": "2027-02-12"
 }
 ],
 "errors": []
