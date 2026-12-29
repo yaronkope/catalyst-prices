@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T04:56:41.287198+00:00",
+"generated_at": "2026-12-29T05:11:54.667903+00:00",
 "source": "yfinance",
 "count": 209,
 "ok": 209,
@@ -1017,14 +1017,14 @@
 "mcap_usd": 232258354881
 },
 "373220.KS": {
-"price": 351000.0,
+"price": 350500.0,
 "prev_close": 342000.0,
-"move_pct": 2.632,
+"move_pct": 2.485,
 "asof": "2026-12-29T00:00:00+00:00",
 "session_date": "2026-12-29",
 "stale": false,
 "currency": "KRW",
-"ret_5d": -0.00284,
+"ret_5d": -0.00426,
 "mcap_usd": 59852367478
 },
 "LBRT": {
@@ -1050,14 +1050,14 @@
 "mcap_usd": 144056800167
 },
 "LYC.AX": {
-"price": 16.815,
+"price": 16.76,
 "prev_close": 16.11,
-"move_pct": 4.376,
+"move_pct": 4.035,
 "asof": "2026-12-29T00:00:00+00:00",
 "session_date": "2026-12-29",
 "stale": false,
 "currency": "AUD",
-"ret_5d": 0.10917,
+"ret_5d": 0.10554,
 "mcap_usd": 11028240501
 },
 "MAERSK-B.CO": {
@@ -1127,14 +1127,14 @@
 "mcap_usd": 5645373318
 },
 "2454.TW": {
-"price": 3655.0,
+"price": 3675.0,
 "prev_close": 3475.0,
-"move_pct": 5.18,
+"move_pct": 5.755,
 "asof": "2026-12-29T00:00:00+00:00",
 "session_date": "2026-12-29",
 "stale": false,
 "currency": "TWD",
-"ret_5d": -0.04569,
+"ret_5d": -0.04047,
 "mcap_usd": 167877372925
 },
 "META": {
@@ -1523,14 +1523,14 @@
 "mcap_usd": 124199879028
 },
 "005930.KS": {
-"price": 179600.0,
+"price": 179950.0,
 "prev_close": 178700.0,
-"move_pct": 0.504,
+"move_pct": 0.699,
 "asof": "2026-12-29T00:00:00+00:00",
 "session_date": "2026-12-29",
 "stale": false,
 "currency": "KRW",
-"ret_5d": -0.03233,
+"ret_5d": -0.03044,
 "mcap_usd": 870308996609
 },
 "SNDK": {
@@ -1600,14 +1600,14 @@
 "mcap_usd": 123593894013
 },
 "000660.KS": {
-"price": 1152000.0,
+"price": 1153500.0,
 "prev_close": 1134000.0,
-"move_pct": 1.587,
+"move_pct": 1.72,
 "asof": "2026-12-29T00:00:00+00:00",
 "session_date": "2026-12-29",
 "stale": false,
 "currency": "KRW",
-"ret_5d": -0.07618,
+"ret_5d": -0.07498,
 "mcap_usd": 598064879488
 },
 "SLB": {
@@ -1765,14 +1765,14 @@
 "mcap_usd": 46778085949
 },
 "8035.T": {
-"price": 8147.0,
+"price": 8143.0,
 "prev_close": 7987.0,
-"move_pct": 2.003,
+"move_pct": 1.953,
 "asof": "2026-12-29T00:00:00+00:00",
 "session_date": "2026-12-29",
 "stale": false,
 "currency": "JPY",
-"ret_5d": -0.01487,
+"ret_5d": -0.01536,
 "mcap_usd": 110879766477
 },
 "TSEM": {
@@ -2051,36 +2051,36 @@
 "mcap_usd": null
 },
 "BZ=F": {
-"price": 88.85,
-"prev_close": 90.8,
-"move_pct": -2.148,
-"asof": "2026-12-28T00:00:00+00:00",
-"session_date": "2026-12-28",
+"price": 88.98,
+"prev_close": 90.15,
+"move_pct": -1.298,
+"asof": "2026-12-29T00:00:00+00:00",
+"session_date": "2026-12-29",
 "stale": false,
 "currency": "USD",
-"ret_5d": -0.013,
+"ret_5d": -0.01799,
 "mcap_usd": null
 },
 "CL=F": {
-"price": 80.78,
-"prev_close": 80.93,
-"move_pct": -0.185,
-"asof": "2026-12-28T00:00:00+00:00",
-"session_date": "2026-12-28",
+"price": 80.86,
+"prev_close": 79.89,
+"move_pct": 1.214,
+"asof": "2026-12-29T00:00:00+00:00",
+"session_date": "2026-12-29",
 "stale": false,
 "currency": "USD",
-"ret_5d": -0.00578,
+"ret_5d": -0.01318,
 "mcap_usd": null
 },
 "NG=F": {
-"price": 2.739,
-"prev_close": 3.444,
-"move_pct": -20.47,
-"asof": "2026-12-28T00:00:00+00:00",
-"session_date": "2026-12-28",
+"price": 2.741,
+"prev_close": 2.987,
+"move_pct": -8.236,
+"asof": "2026-12-29T00:00:00+00:00",
+"session_date": "2026-12-29",
 "stale": false,
 "currency": "USD",
-"ret_5d": -0.23299,
+"ret_5d": -0.21663,
 "mcap_usd": null
 },
 "^TNX": {
@@ -2095,25 +2095,25 @@
 "mcap_usd": null
 },
 "BTC-USD": {
-"price": 49202.5703,
+"price": 49158.4609,
 "prev_close": 49236.9883,
-"move_pct": -0.07,
+"move_pct": -0.159,
 "asof": "2026-12-29T00:00:00+00:00",
 "session_date": "2026-12-29",
 "stale": false,
 "currency": "USD",
-"ret_5d": 0.04689,
+"ret_5d": 0.04595,
 "mcap_usd": null
 },
 "ILS=X": {
-"price": 3.3077,
+"price": 3.3113,
 "prev_close": 3.2979,
-"move_pct": 0.298,
+"move_pct": 0.407,
 "asof": "2026-12-29T00:00:00+00:00",
 "session_date": "2026-12-29",
 "stale": false,
 "currency": "ILS",
-"ret_5d": -0.0039,
+"ret_5d": -0.00282,
 "mcap_usd": null
 },
 "^TA125.TA": {
