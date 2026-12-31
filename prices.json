@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T00:39:54.798453+00:00",
+"generated_at": "2026-12-31T00:55:20.701211+00:00",
 "source": "yfinance",
 "count": 209,
 "ok": 209,
@@ -1050,14 +1050,14 @@
 "mcap_usd": 146528552634
 },
 "LYC.AX": {
-"price": 16.87,
+"price": 16.84,
 "prev_close": 17.0,
-"move_pct": -0.765,
+"move_pct": -0.941,
 "asof": "2026-12-31T00:00:00+00:00",
 "session_date": "2026-12-31",
 "stale": false,
 "currency": "AUD",
-"ret_5d": 0.09262,
+"ret_5d": 0.09067,
 "mcap_usd": 10917714689
 },
 "MAERSK-B.CO": {
@@ -1358,14 +1358,14 @@
 "mcap_usd": 356076072992
 },
 "PDN.AX": {
-"price": 6.92,
+"price": 7.0,
 "prev_close": 6.9,
-"move_pct": 0.29,
+"move_pct": 1.449,
 "asof": "2026-12-31T00:00:00+00:00",
 "session_date": "2026-12-31",
 "stale": false,
 "currency": "AUD",
-"ret_5d": -0.0442,
+"ret_5d": -0.03315,
 "mcap_usd": 2303917031
 },
 "PANW": {
@@ -2095,25 +2095,25 @@
 "mcap_usd": null
 },
 "BTC-USD": {
-"price": 50650.1797,
+"price": 50967.5,
 "prev_close": 48033.0781,
-"move_pct": 5.449,
+"move_pct": 6.109,
 "asof": "2026-12-31T00:00:00+00:00",
 "session_date": "2026-12-31",
 "stale": false,
 "currency": "USD",
-"ret_5d": 0.01593,
+"ret_5d": 0.02229,
 "mcap_usd": null
 },
 "ILS=X": {
-"price": 3.3304,
+"price": 3.3298,
 "prev_close": 3.3056,
-"move_pct": 0.751,
+"move_pct": 0.733,
 "asof": "2026-12-31T00:00:00+00:00",
 "session_date": "2026-12-31",
 "stale": false,
 "currency": "ILS",
-"ret_5d": -0.00201,
+"ret_5d": -0.00219,
 "mcap_usd": null
 },
 "^TA125.TA": {
