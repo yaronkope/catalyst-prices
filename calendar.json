@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T04:03:52+00:00",
+"generated_at": "2027-01-01T04:03:49+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -20,7 +20,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.197,
-"rev_est": 485132471530.0
+"rev_est": 484240530250.0
 },
 {
 "t": "TSM",
@@ -140,7 +140,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 118226.82,
-"rev_est": 129819057060000.0
+"rev_est": 129698451740000.0
 },
 {
 "t": "005930.KS",
@@ -149,8 +149,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 16495.332,
-"rev_est": 221683447430000.0
+"eps_est": 16266.456,
+"rev_est": 221323804510000.0
 },
 {
 "t": "ASML",
@@ -209,8 +209,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": -0.0219,
-"rev_est": 1171483520.0
+"eps_est": -0.0214,
+"rev_est": 1172983520.0
 },
 {
 "t": "LRCX",
@@ -260,7 +260,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.5428,
-"rev_est": 34678645010.0
+"rev_est": 34689136480.0
 },
 {
 "t": "TEVA",
@@ -280,7 +280,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 0.5039,
-"rev_est": 29135453040.0
+"rev_est": 29134046370.0
 },
 {
 "t": "UMC",
@@ -353,6 +353,16 @@
 "rev_est": 5966943350.0
 },
 {
+"t": "SNDK",
+"name": "Sandisk Corporation",
+"date": "2027-01-28",
+"time": "amc",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": 7.1233,
+"rev_est": 12468370610.0
+},
+{
 "t": "TMUS",
 "name": "T-Mobile US, Inc.",
 "date": "2027-01-28",
@@ -419,8 +429,8 @@
 "time": "amc",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 2.9376,
-"rev_est": 17056738549.0
+"eps_est": 2.9365,
+"rev_est": 17054088220.0
 },
 {
 "t": "CAT",
@@ -783,16 +793,6 @@
 "rev_est": 216633870.0
 },
 {
-"t": "SNDK",
-"name": "Sandisk Corporation",
-"date": "2027-02-10",
-"time": "amc",
-"source": "yfinance",
-"confirmed": false,
-"eps_est": 7.1233,
-"rev_est": 12468370610.0
-},
-{
 "t": "TSEM",
 "name": "Tower Semiconductor Ltd.",
 "date": "2027-02-10",
@@ -819,8 +819,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": false,
-"eps_est": 25.4122,
-"rev_est": 220148533010.0
+"eps_est": 25.3604,
+"rev_est": 220754368550.0
 },
 {
 "t": "AMAT",
@@ -940,7 +940,17 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.4,
-"rev_est": 1112989680.0
+"rev_est": 1114134020.0
+},
+{
+"t": "HIVE",
+"name": "HIVE Digital Technologies Ltd",
+"date": "2027-02-15",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": -0.1,
+"rev_est": 86064500.0
 }
 ],
 "macro": [],
@@ -980,10 +990,6 @@
 {
 "t": "2454.TW",
 "date": "2027-01-05"
-},
-{
-"t": "NTR",
-"date": "2026-12-31"
 },
 {
 "t": "ORCL",
