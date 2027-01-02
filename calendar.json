@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T04:03:49+00:00",
+"generated_at": "2027-01-02T04:03:47+00:00",
 "horizon_days": 45,
 "earnings": [
 {
@@ -20,7 +20,7 @@
 "source": "yfinance",
 "confirmed": true,
 "eps_est": 0.197,
-"rev_est": 484240530250.0
+"rev_est": 485140081290.0
 },
 {
 "t": "TSM",
@@ -29,8 +29,8 @@
 "time": "bmo",
 "source": "yfinance",
 "confirmed": true,
-"eps_est": 5.1641,
-"rev_est": 1711868195920.0
+"eps_est": 5.1675,
+"rev_est": 1710430617840.0
 },
 {
 "t": "TDY",
@@ -150,7 +150,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 16266.456,
-"rev_est": 221323804510000.0
+"rev_est": 221508586120000.0
 },
 {
 "t": "ASML",
@@ -340,7 +340,7 @@
 "source": "yfinance",
 "confirmed": false,
 "eps_est": 0.2489,
-"rev_est": 15617278600.0
+"rev_est": 15619348560.0
 },
 {
 "t": "LHX",
@@ -951,6 +951,36 @@
 "confirmed": false,
 "eps_est": -0.1,
 "rev_est": 86064500.0
+},
+{
+"t": "CAP.PA",
+"name": "CAPGEMINI",
+"date": "2027-02-16",
+"time": "bmo",
+"source": "yfinance",
+"confirmed": true,
+"eps_est": null,
+"rev_est": 6345001000.0
+},
+{
+"t": "DVN",
+"name": "Devon Energy Corporation",
+"date": "2027-02-16",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1.5077,
+"rev_est": 7290229500.0
+},
+{
+"t": "PANW",
+"name": "Palo Alto Networks, Inc.",
+"date": "2027-02-16",
+"time": "amc",
+"source": "yfinance",
+"confirmed": false,
+"eps_est": 1.0278,
+"rev_est": 3546277760.0
 }
 ],
 "macro": [],
